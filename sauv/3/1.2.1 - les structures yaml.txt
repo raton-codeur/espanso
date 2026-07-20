@@ -1,0 +1,59 @@
+les structures yaml
+	• "clé: valeur" basique : [
+nom: Alice
+age: 25
+actif: true
+		]
+			équivalent Python : [
+{
+    "nom": "Alice",
+    "age": 25,
+    "actif": True
+}
+			]
+
+	• sous-dictionnaire : [
+utilisateur:
+  nom: Alice
+  age: 25
+	]
+		équivalent Python : [
+{
+    "utilisateur": {
+        "nom": "Alice",
+        "age": 25
+    }
+}
+		]
+
+	• liste : [
+fruits:
+  - pomme
+  - banane
+  - orange
+	]
+		équivalent Python : [
+{
+    "fruits": [
+        "pomme",
+        "banane",
+        "orange"
+    ]
+}
+		]
+
+	• liste de dictionnaires : [
+utilisateurs:
+  - nom: Alice
+    age: 25
+  - nom: Bob
+    age: 30
+	]
+		équivalent Python : [
+{
+    "utilisateurs": [
+        {"nom": "Alice", "age": 25},
+        {"nom": "Bob", "age": 30}
+    ]
+}
+		]

@@ -1,0 +1,5754 @@
+[
+  {
+    "abreviation": "tlj=",
+    "contenu": "se peser, compter les kcal, cuisiner\nJT d'hier soir\nrévisions\npiano, solfège, boulier\nétirements, playlist\nnouvelles cartes et modif\nmails, slack, calendrier\ndictée\n",
+    "to_del": true
+  },
+  {
+    "abreviation": "ç=",
+    "contenu": "\n(1 pluriel)",
+    "to_del": true
+  },
+  {
+    "abreviation": "l=",
+    "contenu": "je fais un projet inspiré de transcendence de 42. ce sera un site web avec authentification pour jouer à pong en ligne entre amis. ma stack : docker, nginx, frontend en TypeScript avec react, react router et vite. Backend en nestJS. Mon front est sur https://transcendence et mon back sur https://api.transcendence\n\nJe commence l'authentification. Je vais faire ça avec un JWT envoyé en cookie httponly.",
+    "to_del": true
+  },
+  {
+    "abreviation": "m=",
+    "contenu": "pouvoir sucrant :\nkcal/100g :",
+    "to_del": true
+  },
+  {
+    "abreviation": "d/=",
+    "contenu": "【date:short】",
+    "to_del": true
+  },
+  {
+    "abreviation": "h=",
+    "contenu": "【time:medium】",
+    "to_del": true
+  },
+  {
+    "abreviation": "mio=",
+    "contenu": "microscope optique",
+    "to_del": true
+  },
+  {
+    "abreviation": "mié=",
+    "contenu": "microscope électronique",
+    "to_del": true
+  },
+  {
+    "abreviation": "hotmail=",
+    "contenu": "quentinhauuy@hotmail.com"
+  },
+  {
+    "abreviation": "gmail=",
+    "contenu": "quentinhauuy@gmail.com"
+  },
+  {
+    "abreviation": "çè'=",
+    "contenu": "9740198656320"
+  },
+  {
+    "abreviation": "qç=",
+    "contenu": "Q9u7e4n0t1i9n8"
+  },
+  {
+    "abreviation": "ie",
+    "contenu": "c'est-à-dire"
+  },
+  {
+    "abreviation": "ac=",
+    "contenu": "anticorps",
+    "to_del": true
+  },
+  {
+    "abreviation": "ag=",
+    "contenu": "antigène",
+    "to_del": true
+  },
+  {
+    "abreviation": "c=",
+    "contenu": "C++",
+    "to_del": true
+  },
+  {
+    "abreviation": "vide=",
+    "contenu": "∅"
+  },
+  {
+    "abreviation": "ex=",
+    "contenu": "exemple"
+  },
+  {
+    "abreviation": "mp=",
+    "contenu": "membrane plasmique",
+    "to_del": true
+  },
+  {
+    "abreviation": "prdt=",
+    "contenu": "production"
+  },
+  {
+    "abreviation": "tic=",
+    "contenu": "tissu conjonctif",
+    "to_del": true
+  },
+  {
+    "abreviation": "cb",
+    "contenu": "combien"
+  },
+  {
+    "abreviation": "chr=",
+    "contenu": "chromosome",
+    "to_del": true
+  },
+  {
+    "abreviation": "spz=",
+    "contenu": "spermatozoïde",
+    "to_del": true
+  },
+  {
+    "abreviation": "ds",
+    "contenu": "dans"
+  },
+  {
+    "abreviation": "qd",
+    "contenu": "quand"
+  },
+  {
+    "abreviation": "adv=",
+    "contenu": "adverbe"
+  },
+  {
+    "abreviation": "ppré=",
+    "contenu": "participe présent",
+    "to_del": true
+  },
+  {
+    "abreviation": "nb",
+    "contenu": "nombre"
+  },
+  {
+    "abreviation": "syy",
+    "contenu": "synonyme"
+  },
+  {
+    "abreviation": "adj=",
+    "contenu": "adjectif"
+  },
+  {
+    "abreviation": "cm",
+    "contenu": "comment"
+  },
+  {
+    "abreviation": "pls",
+    "contenu": "plusieurs"
+  },
+  {
+    "abreviation": "tf",
+    "contenu": "transforme"
+  },
+  {
+    "abreviation": "ti=",
+    "contenu": "tissu",
+    "to_del": true
+  },
+  {
+    "abreviation": "dvpm",
+    "contenu": "développement"
+  },
+  {
+    "abreviation": "dvp",
+    "contenu": "développe"
+  },
+  {
+    "abreviation": "ez=",
+    "contenu": "enzyme"
+  },
+  {
+    "abreviation": "pé=",
+    "contenu": "protéine"
+  },
+  {
+    "abreviation": "ey=",
+    "contenu": "embryon",
+    "to_del": true
+  },
+  {
+    "abreviation": "eya=",
+    "contenu": "embryonnaire",
+    "to_del": true
+  },
+  {
+    "abreviation": "mn=",
+    "contenu": "multiplication"
+  },
+  {
+    "abreviation": "tft",
+    "contenu": "transformation"
+  },
+  {
+    "abreviation": "pr=",
+    "contenu": "pour"
+  },
+  {
+    "abreviation": "ml=",
+    "contenu": "molécule"
+  },
+  {
+    "abreviation": "ca=",
+    "contenu": "cellulaire"
+  },
+  {
+    "abreviation": "élé=",
+    "contenu": "électron"
+  },
+  {
+    "abreviation": "prr=",
+    "contenu": "proton",
+    "to_del": true
+  },
+  {
+    "abreviation": "coez=",
+    "contenu": "coenzyme"
+  },
+  {
+    "abreviation": "car=",
+    "contenu": "caractère"
+  },
+  {
+    "abreviation": "cq=",
+    "contenu": "caractéristique"
+  },
+  {
+    "abreviation": "es=",
+    "contenu": "ensemble"
+  },
+  {
+    "abreviation": "mla=",
+    "contenu": "moléculaire"
+  },
+  {
+    "abreviation": "com=",
+    "contenu": "communique"
+  },
+  {
+    "abreviation": "sy=",
+    "contenu": "système"
+  },
+  {
+    "abreviation": "syi=",
+    "contenu": "système immunitaire"
+  },
+  {
+    "abreviation": "syd=",
+    "contenu": "système digestif"
+  },
+  {
+    "abreviation": "miio=",
+    "contenu": "microscopie optique",
+    "to_del": true
+  },
+  {
+    "abreviation": "miié=",
+    "contenu": "microscopie électronique",
+    "to_del": true
+  },
+  {
+    "abreviation": "mtn",
+    "contenu": "maintenant"
+  },
+  {
+    "abreviation": "sg=",
+    "contenu": "signe",
+    "to_del": true
+  },
+  {
+    "abreviation": "sgl=",
+    "contenu": "signal",
+    "to_del": true
+  },
+  {
+    "abreviation": "sglm",
+    "contenu": "signalement"
+  },
+  {
+    "abreviation": "cx",
+    "contenu": "c'est"
+  },
+  {
+    "abreviation": "spé=",
+    "contenu": "spécial"
+  },
+  {
+    "abreviation": "spéq=",
+    "contenu": "spécifique"
+  },
+  {
+    "abreviation": "&ere",
+    "contenu": "première"
+  },
+  {
+    "abreviation": "&er",
+    "contenu": "premier"
+  },
+  {
+    "abreviation": "ée",
+    "contenu": "deuxième"
+  },
+  {
+    "abreviation": "\"e",
+    "contenu": "troisième"
+  },
+  {
+    "abreviation": "'e",
+    "contenu": "quatrième"
+  },
+  {
+    "abreviation": "(e",
+    "contenu": "cinquième"
+  },
+  {
+    "abreviation": "§e",
+    "contenu": "sixième"
+  },
+  {
+    "abreviation": "èe",
+    "contenu": "septième"
+  },
+  {
+    "abreviation": "!e",
+    "contenu": "huitième"
+  },
+  {
+    "abreviation": "çe",
+    "contenu": "neuvième"
+  },
+  {
+    "abreviation": "&àe",
+    "contenu": "dixième"
+  },
+  {
+    "abreviation": "md=",
+    "contenu": "maladie"
+  },
+  {
+    "abreviation": "pd=",
+    "contenu": "pendant"
+  },
+  {
+    "abreviation": "dp=",
+    "contenu": "dépend"
+  },
+  {
+    "abreviation": "dpm=",
+    "contenu": "dépendamment"
+  },
+  {
+    "abreviation": "idpm=",
+    "contenu": "indépendamment"
+  },
+  {
+    "abreviation": "rn=",
+    "contenu": "réaction"
+  },
+  {
+    "abreviation": "chq",
+    "contenu": "chaque"
+  },
+  {
+    "abreviation": "chm",
+    "contenu": "chimique"
+  },
+  {
+    "abreviation": "dif=",
+    "contenu": "différent"
+  },
+  {
+    "abreviation": "difc=",
+    "contenu": "différence"
+  },
+  {
+    "abreviation": "difm",
+    "contenu": "différemment"
+  },
+  {
+    "abreviation": "diff=",
+    "contenu": "difficile"
+  },
+  {
+    "abreviation": "diffm",
+    "contenu": "difficilement"
+  },
+  {
+    "abreviation": "cr=",
+    "contenu": "croissance"
+  },
+  {
+    "abreviation": "aug=",
+    "contenu": "augmente"
+  },
+  {
+    "abreviation": "augt",
+    "contenu": "augmentation"
+  },
+  {
+    "abreviation": "dim=",
+    "contenu": "diminue"
+  },
+  {
+    "abreviation": "dimt",
+    "contenu": "diminution"
+  },
+  {
+    "abreviation": "caré=",
+    "contenu": "caractérisé"
+  },
+  {
+    "abreviation": "mi=",
+    "contenu": "microscope"
+  },
+  {
+    "abreviation": "RE=",
+    "contenu": "réticulum endoplasmique"
+  },
+  {
+    "abreviation": "apg=",
+    "contenu": "appareil de Golgi",
+    "to_del": true
+  },
+  {
+    "abreviation": "apl=",
+    "contenu": "applique"
+  },
+  {
+    "abreviation": "aplt",
+    "contenu": "application"
+  },
+  {
+    "abreviation": "app=",
+    "contenu": "appareil",
+    "to_del": true
+  },
+  {
+    "abreviation": "sf=",
+    "contenu": "surface",
+    "to_del": true
+  },
+  {
+    "abreviation": "EN=",
+    "contenu": "enveloppe nucléaire ",
+    "to_del": true
+  },
+  {
+    "abreviation": "cc",
+    "contenu": "comme"
+  },
+  {
+    "abreviation": "ap=",
+    "contenu": "après"
+  },
+  {
+    "abreviation": "ar=",
+    "contenu": "apprendre"
+  },
+  {
+    "abreviation": "ad=",
+    "contenu": "acide"
+  },
+  {
+    "abreviation": "bq=",
+    "contenu": "basique"
+  },
+  {
+    "abreviation": "al=",
+    "contenu": "alors"
+  },
+  {
+    "abreviation": "én=",
+    "contenu": "énergie"
+  },
+  {
+    "abreviation": "oba=",
+    "contenu": "orbitale atomique",
+    "to_del": true
+  },
+  {
+    "abreviation": "aé=",
+    "contenu": "acide aminé"
+  },
+  {
+    "abreviation": "aés=",
+    "contenu": "acides aminés"
+  },
+  {
+    "abreviation": "ppt",
+    "contenu": "propriété"
+  },
+  {
+    "abreviation": "edm=",
+    "contenu": "endomembrane",
+    "to_del": true
+  },
+  {
+    "abreviation": "edma=",
+    "contenu": "endomembranaire",
+    "to_del": true
+  },
+  {
+    "abreviation": "ntm",
+    "contenu": "notamment"
+  },
+  {
+    "abreviation": "gmtg=",
+    "contenu": "gamétogenèse",
+    "to_del": true
+  },
+  {
+    "abreviation": "gmt=",
+    "contenu": "gamète",
+    "to_del": true
+  },
+  {
+    "abreviation": "prd=",
+    "contenu": "produit"
+  },
+  {
+    "abreviation": "oé",
+    "contenu": "opposé"
+  },
+  {
+    "abreviation": "opé=",
+    "contenu": "opération"
+  },
+  {
+    "abreviation": "sgf",
+    "contenu": "signifie"
+  },
+  {
+    "abreviation": "st=",
+    "contenu": "signification"
+  },
+  {
+    "abreviation": "vt=",
+    "contenu": "variation"
+  },
+  {
+    "abreviation": "ct",
+    "contenu": "concentration"
+  },
+  {
+    "abreviation": "sbb=",
+    "contenu": "substrat"
+  },
+  {
+    "abreviation": "acc=",
+    "contenu": "accélère"
+  },
+  {
+    "abreviation": "accé=",
+    "contenu": "accéléré"
+  },
+  {
+    "abreviation": "acct",
+    "contenu": "accélération"
+  },
+  {
+    "abreviation": "at=",
+    "contenu": "attention"
+  },
+  {
+    "abreviation": "até=",
+    "contenu": "activité"
+  },
+  {
+    "abreviation": "pt=",
+    "contenu": "point"
+  },
+  {
+    "abreviation": "ctr=",
+    "contenu": "contrôle"
+  },
+  {
+    "abreviation": "mét=",
+    "contenu": "métabolis",
+    "to_del": false
+  },
+  {
+    "abreviation": "métq",
+    "contenu": "métabolique"
+  },
+  {
+    "abreviation": "ég=",
+    "contenu": "égal"
+  },
+  {
+    "abreviation": "égm",
+    "contenu": "également"
+  },
+  {
+    "abreviation": "ué",
+    "contenu": "utilisé"
+  },
+  {
+    "abreviation": "fn=",
+    "contenu": "fonction"
+  },
+  {
+    "abreviation": "cpt=",
+    "contenu": "compartiment"
+  },
+  {
+    "abreviation": "cptt",
+    "contenu": "compartimentation"
+  },
+  {
+    "abreviation": "mf=",
+    "contenu": "modifie"
+  },
+  {
+    "abreviation": "mft",
+    "contenu": "modification"
+  },
+  {
+    "abreviation": "mba=",
+    "contenu": "membranaire"
+  },
+  {
+    "abreviation": "sh=",
+    "contenu": "synthèse"
+  },
+  {
+    "abreviation": "shs=",
+    "contenu": "synthétise"
+  },
+  {
+    "abreviation": "sé=",
+    "contenu": "sécrète"
+  },
+  {
+    "abreviation": "sét=",
+    "contenu": "sécrétion"
+  },
+  {
+    "abreviation": "séé=",
+    "contenu": "sécrété"
+  },
+  {
+    "abreviation": "vsl=",
+    "contenu": "vésicule",
+    "to_del": true
+  },
+  {
+    "abreviation": "sté=",
+    "contenu": "stéroïde",
+    "to_del": true
+  },
+  {
+    "abreviation": "nv",
+    "contenu": "nouveau"
+  },
+  {
+    "abreviation": "nvl",
+    "contenu": "nouvel"
+  },
+  {
+    "abreviation": "nvlm",
+    "contenu": "nouvellement"
+  },
+  {
+    "abreviation": "mb",
+    "contenu": "membrane"
+  },
+  {
+    "abreviation": "ox=",
+    "contenu": "oxyde",
+    "to_del": true
+  },
+  {
+    "abreviation": "oxt=",
+    "contenu": "oxydation",
+    "to_del": true
+  },
+  {
+    "abreviation": "aag=",
+    "contenu": "acide gras"
+  },
+  {
+    "abreviation": "aags=",
+    "contenu": "acides gras"
+  },
+  {
+    "abreviation": "rpo=",
+    "contenu": "respiratoire",
+    "to_del": true
+  },
+  {
+    "abreviation": "rp=",
+    "contenu": "respire",
+    "to_del": true
+  },
+  {
+    "abreviation": "rpt=",
+    "contenu": "respiration"
+  },
+  {
+    "abreviation": "ezq=",
+    "contenu": "enzymatique"
+  },
+  {
+    "abreviation": "gn=",
+    "contenu": "gène",
+    "to_del": true
+  },
+  {
+    "abreviation": "gq=",
+    "contenu": "génétique"
+  },
+  {
+    "abreviation": "ya=",
+    "contenu": "il y a"
+  },
+  {
+    "abreviation": "et=",
+    "contenu": "être"
+  },
+  {
+    "abreviation": "été=",
+    "contenu": "était"
+  },
+  {
+    "abreviation": "étés=",
+    "contenu": "étaient"
+  },
+  {
+    "abreviation": "vss",
+    "contenu": "vitesse"
+  },
+  {
+    "abreviation": "ln=",
+    "contenu": "liaison"
+  },
+  {
+    "abreviation": "élq",
+    "contenu": "électrique"
+  },
+  {
+    "abreviation": "éloq",
+    "contenu": "électronique"
+  },
+  {
+    "abreviation": "syn=",
+    "contenu": "système nerveux"
+  },
+  {
+    "abreviation": "cys=",
+    "contenu": "cytosquelette",
+    "to_del": true
+  },
+  {
+    "abreviation": "av=",
+    "contenu": "avec"
+  },
+  {
+    "abreviation": "dg=",
+    "contenu": "dégrade"
+  },
+  {
+    "abreviation": "dgé=",
+    "contenu": "dégradé"
+  },
+  {
+    "abreviation": "dgt",
+    "contenu": "dégradation"
+  },
+  {
+    "abreviation": "cd=",
+    "contenu": "condition"
+  },
+  {
+    "abreviation": "éq=",
+    "contenu": "équilibre"
+  },
+  {
+    "abreviation": "thq=",
+    "contenu": "thermodynamique"
+  },
+  {
+    "abreviation": "thqm=",
+    "contenu": "thermodynamiquement"
+  },
+  {
+    "abreviation": "rnc=",
+    "contenu": "réaction chimique"
+  },
+  {
+    "abreviation": "rncs=",
+    "contenu": "réactions chimiques"
+  },
+  {
+    "abreviation": "in=",
+    "contenu": "interagit",
+    "to_del": true
+  },
+  {
+    "abreviation": "po=",
+    "contenu": "position"
+  },
+  {
+    "abreviation": "ciq=",
+    "contenu": "cinétique",
+    "to_del": true
+  },
+  {
+    "abreviation": "mvm",
+    "contenu": "mouvement"
+  },
+  {
+    "abreviation": "va=",
+    "contenu": "variable"
+  },
+  {
+    "abreviation": "maq=",
+    "contenu": "mathématique"
+  },
+  {
+    "abreviation": "inr=",
+    "contenu": "interagir",
+    "to_del": true
+  },
+  {
+    "abreviation": "péq=",
+    "contenu": "protéique"
+  },
+  {
+    "abreviation": "mu=",
+    "contenu": "muscle"
+  },
+  {
+    "abreviation": "mua=",
+    "contenu": "musculaire"
+  },
+  {
+    "abreviation": "oss=",
+    "contenu": "osseux"
+  },
+  {
+    "abreviation": "idq",
+    "contenu": "identique"
+  },
+  {
+    "abreviation": "ig=",
+    "contenu": "immunoglobuline",
+    "to_del": true
+  },
+  {
+    "abreviation": "sn=",
+    "contenu": "sont",
+    "to_del": true
+  },
+  {
+    "abreviation": "sél=",
+    "contenu": "sélectionne"
+  },
+  {
+    "abreviation": "sélé=",
+    "contenu": "sélectionné"
+  },
+  {
+    "abreviation": "csq",
+    "contenu": "conséquence"
+  },
+  {
+    "abreviation": "inn=",
+    "contenu": "initial",
+    "to_del": true
+  },
+  {
+    "abreviation": "max=",
+    "contenu": "maximal"
+  },
+  {
+    "abreviation": "maxx=",
+    "contenu": "maximum"
+  },
+  {
+    "abreviation": "min=",
+    "contenu": "minimal"
+  },
+  {
+    "abreviation": "minn=",
+    "contenu": "minimum"
+  },
+  {
+    "abreviation": "ctt",
+    "contenu": "constant"
+  },
+  {
+    "abreviation": "dir=",
+    "contenu": "direct"
+  },
+  {
+    "abreviation": "dirm=",
+    "contenu": "directement"
+  },
+  {
+    "abreviation": "para=",
+    "contenu": "paramètre"
+  },
+  {
+    "abreviation": "chgm",
+    "contenu": "changement"
+  },
+  {
+    "abreviation": "mè=",
+    "contenu": "manière"
+  },
+  {
+    "abreviation": "chg",
+    "contenu": "change"
+  },
+  {
+    "abreviation": "échg",
+    "contenu": "échange"
+  },
+  {
+    "abreviation": "él=",
+    "contenu": "élément"
+  },
+  {
+    "abreviation": "cpé",
+    "contenu": "composé"
+  },
+  {
+    "abreviation": "cpo",
+    "contenu": "composition"
+  },
+  {
+    "abreviation": "cp=",
+    "contenu": "compose"
+  },
+  {
+    "abreviation": "comt=",
+    "contenu": "communication"
+  },
+  {
+    "abreviation": "con=",
+    "contenu": "contact"
+  },
+  {
+    "abreviation": "if=",
+    "contenu": "informe"
+  },
+  {
+    "abreviation": "ift",
+    "contenu": "information"
+  },
+  {
+    "abreviation": "ft=",
+    "contenu": "facteur"
+  },
+  {
+    "abreviation": "ipt=",
+    "contenu": "implication"
+  },
+  {
+    "abreviation": "ch=",
+    "contenu": "cherche"
+  },
+  {
+    "abreviation": "rhh",
+    "contenu": "recherche"
+  },
+  {
+    "abreviation": "tj",
+    "contenu": "toujours"
+  },
+  {
+    "abreviation": ")=",
+    "contenu": "●"
+  },
+  {
+    "abreviation": "-=",
+    "contenu": "→"
+  },
+  {
+    "abreviation": ";k=",
+    "contenu": "【key:⌫ code:51】·",
+    "to_del": true
+  },
+  {
+    "abreviation": "sv=",
+    "contenu": "souvent"
+  },
+  {
+    "abreviation": "pf=",
+    "contenu": "parfois"
+  },
+  {
+    "abreviation": "jm",
+    "contenu": "jamais"
+  },
+  {
+    "abreviation": "cn",
+    "contenu": "correspond"
+  },
+  {
+    "abreviation": "e=",
+    "contenu": "É"
+  },
+  {
+    "abreviation": "mm",
+    "contenu": "même"
+  },
+  {
+    "abreviation": "te=",
+    "contenu": "temps"
+  },
+  {
+    "abreviation": "prs=",
+    "contenu": "présente"
+  },
+  {
+    "abreviation": "prsé=",
+    "contenu": "présenté"
+  },
+  {
+    "abreviation": "lg",
+    "contenu": "longtemps"
+  },
+  {
+    "abreviation": "bc",
+    "contenu": "beaucoup"
+  },
+  {
+    "abreviation": "pte",
+    "contenu": "peut-être"
+  },
+  {
+    "abreviation": "dmg",
+    "contenu": "dommage"
+  },
+  {
+    "abreviation": "esq",
+    "contenu": "est-ce que"
+  },
+  {
+    "abreviation": "ser=",
+    "contenu": "sérieux"
+  },
+  {
+    "abreviation": "serm=",
+    "contenu": "sérieusement"
+  },
+  {
+    "abreviation": "ee",
+    "contenu": "encore"
+  },
+  {
+    "abreviation": "qu=",
+    "contenu": "question"
+  },
+  {
+    "abreviation": "énq",
+    "contenu": "énergétique"
+  },
+  {
+    "abreviation": "eff=",
+    "contenu": "en effet"
+  },
+  {
+    "abreviation": "pa=",
+    "contenu": "phosphate",
+    "to_del": true
+  },
+  {
+    "abreviation": "phs=",
+    "contenu": "photosynthèse"
+  },
+  {
+    "abreviation": "ctl=",
+    "contenu": "catalyse",
+    "to_del": true
+  },
+  {
+    "abreviation": "ctlé=",
+    "contenu": "catalysé",
+    "to_del": true
+  },
+  {
+    "abreviation": "élqm",
+    "contenu": "électriquement"
+  },
+  {
+    "abreviation": "pot=",
+    "contenu": "potentiel"
+  },
+  {
+    "abreviation": "potm",
+    "contenu": "potentiellement"
+  },
+  {
+    "abreviation": "ni=",
+    "contenu": "niveau"
+  },
+  {
+    "abreviation": "ef=",
+    "contenu": "effet"
+  },
+  {
+    "abreviation": "efm=",
+    "contenu": "effectivement"
+  },
+  {
+    "abreviation": "psq",
+    "contenu": "parce que"
+  },
+  {
+    "abreviation": "pq",
+    "contenu": "pourquoi"
+  },
+  {
+    "abreviation": "ccx",
+    "contenu": "c'était"
+  },
+  {
+    "abreviation": "auj",
+    "contenu": "aujourd'hui"
+  },
+  {
+    "abreviation": "eft",
+    "contenu": "en fait"
+  },
+  {
+    "abreviation": "qesq",
+    "contenu": "qu'est-ce que"
+  },
+  {
+    "abreviation": "pg=",
+    "contenu": "programme"
+  },
+  {
+    "abreviation": "env",
+    "contenu": "environnement"
+  },
+  {
+    "abreviation": "phq=",
+    "contenu": "physique"
+  },
+  {
+    "abreviation": "pho=",
+    "contenu": "physiologie"
+  },
+  {
+    "abreviation": "phoqm",
+    "contenu": "physiologiquement"
+  },
+  {
+    "abreviation": "phqm",
+    "contenu": "physiquement"
+  },
+  {
+    "abreviation": "phoq=",
+    "contenu": "physiologique"
+  },
+  {
+    "abreviation": "CA=",
+    "contenu": "carbone",
+    "to_del": false
+  },
+  {
+    "abreviation": "N=",
+    "contenu": "azote",
+    "to_del": true
+  },
+  {
+    "abreviation": "O=",
+    "contenu": "oxygène",
+    "to_del": false
+  },
+  {
+    "abreviation": "OO=",
+    "contenu": "dioxygène",
+    "to_del": true
+  },
+  {
+    "abreviation": "H=",
+    "contenu": "hydrogène"
+  },
+  {
+    "abreviation": "NA=",
+    "contenu": "sodium"
+  },
+  {
+    "abreviation": "K=",
+    "contenu": "potassium"
+  },
+  {
+    "abreviation": "MG=",
+    "contenu": "magnésium"
+  },
+  {
+    "abreviation": "CAA=",
+    "contenu": "calcium",
+    "to_del": true
+  },
+  {
+    "abreviation": "S=",
+    "contenu": "soufre"
+  },
+  {
+    "abreviation": "INA=",
+    "contenu": "ion sodium",
+    "to_del": true
+  },
+  {
+    "abreviation": "INAS=",
+    "contenu": "ions sodium",
+    "to_del": true
+  },
+  {
+    "abreviation": "IK=",
+    "contenu": "ion potassium",
+    "to_del": true
+  },
+  {
+    "abreviation": "IKS=",
+    "contenu": "ions potassium",
+    "to_del": true
+  },
+  {
+    "abreviation": "IMG=",
+    "contenu": "ion magnésium",
+    "to_del": true
+  },
+  {
+    "abreviation": "ICA=",
+    "contenu": "ion calcium",
+    "to_del": true
+  },
+  {
+    "abreviation": "CL=",
+    "contenu": "chlore"
+  },
+  {
+    "abreviation": "ICL=",
+    "contenu": "ion chlorure",
+    "to_del": true
+  },
+  {
+    "abreviation": "ICLS=",
+    "contenu": "ions chlorure",
+    "to_del": true
+  },
+  {
+    "abreviation": "IMGS=",
+    "contenu": "ions magnésium",
+    "to_del": true
+  },
+  {
+    "abreviation": "ICAS=",
+    "contenu": "ions calcium",
+    "to_del": true
+  },
+  {
+    "abreviation": "pc=",
+    "contenu": "précis"
+  },
+  {
+    "abreviation": "pcc=",
+    "contenu": "précision"
+  },
+  {
+    "abreviation": "né=",
+    "contenu": "nécessite"
+  },
+  {
+    "abreviation": "néé=",
+    "contenu": "nécessité"
+  },
+  {
+    "abreviation": "néa=",
+    "contenu": "nécessaire"
+  },
+  {
+    "abreviation": "dén=",
+    "contenu": "d'énergie"
+  },
+  {
+    "abreviation": "trr=",
+    "contenu": "transport"
+  },
+  {
+    "abreviation": "lén=",
+    "contenu": "l'énergie"
+  },
+  {
+    "abreviation": "essm",
+    "contenu": "essentiellement"
+  },
+  {
+    "abreviation": "ess=",
+    "contenu": "essentiel"
+  },
+  {
+    "abreviation": "P=",
+    "contenu": "phosphore"
+  },
+  {
+    "abreviation": "py=",
+    "contenu": "phosphoryle",
+    "to_del": true
+  },
+  {
+    "abreviation": "pyé=",
+    "contenu": "phosphorylé",
+    "to_del": true
+  },
+  {
+    "abreviation": "gly=",
+    "contenu": "glycogène",
+    "to_del": true
+  },
+  {
+    "abreviation": "pyt=",
+    "contenu": "phosphorylation",
+    "to_del": true
+  },
+  {
+    "abreviation": "ply=",
+    "contenu": "phosphorolyse",
+    "to_del": true
+  },
+  {
+    "abreviation": "ka=",
+    "contenu": "kinase",
+    "to_del": true
+  },
+  {
+    "abreviation": "plya=",
+    "contenu": "phosphorylase",
+    "to_del": true
+  },
+  {
+    "abreviation": "pha=",
+    "contenu": "phosphatase",
+    "to_del": true
+  },
+  {
+    "abreviation": "ppyt=",
+    "contenu": "déphosphorylation",
+    "to_del": true
+  },
+  {
+    "abreviation": "ppyé=",
+    "contenu": "déphosphorylé",
+    "to_del": true
+  },
+  {
+    "abreviation": "ppy=",
+    "contenu": "déphosphoryle",
+    "to_del": true
+  },
+  {
+    "abreviation": "cna=",
+    "contenu": "correspondance"
+  },
+  {
+    "abreviation": "og=",
+    "contenu": "organique"
+  },
+  {
+    "abreviation": "iog=",
+    "contenu": "inorganique"
+  },
+  {
+    "abreviation": "suc=",
+    "contenu": "saccharose",
+    "to_del": true
+  },
+  {
+    "abreviation": "fnn=",
+    "contenu": "fonctionne"
+  },
+  {
+    "abreviation": "fnm",
+    "contenu": "fonctionnement"
+  },
+  {
+    "abreviation": "ab=",
+    "contenu": "absent"
+  },
+  {
+    "abreviation": "abc=",
+    "contenu": "absence"
+  },
+  {
+    "abreviation": "mit=",
+    "contenu": "mitochondrie",
+    "to_del": true
+  },
+  {
+    "abreviation": "glyl=",
+    "contenu": "glycolyse",
+    "to_del": true
+  },
+  {
+    "abreviation": "crr=",
+    "contenu": "certain",
+    "to_del": true
+  },
+  {
+    "abreviation": "crrm=",
+    "contenu": "certainement",
+    "to_del": true
+  },
+  {
+    "abreviation": "cbt=",
+    "contenu": "carboxylation",
+    "to_del": true
+  },
+  {
+    "abreviation": "ccbt=",
+    "contenu": "décarboxylation",
+    "to_del": true
+  },
+  {
+    "abreviation": "ccbto=",
+    "contenu": "décarboxylation oxydative",
+    "to_del": true
+  },
+  {
+    "abreviation": "pyto=",
+    "contenu": "phosphorylation oxydative",
+    "to_del": true
+  },
+  {
+    "abreviation": "oxv=",
+    "contenu": "oxydative"
+  },
+  {
+    "abreviation": "cv",
+    "contenu": "cette"
+  },
+  {
+    "abreviation": "bio=",
+    "contenu": "biologie"
+  },
+  {
+    "abreviation": "bioq=",
+    "contenu": "biologique"
+  },
+  {
+    "abreviation": "vdpp=",
+    "contenu": "voie des pentoses phosphates",
+    "to_del": true
+  },
+  {
+    "abreviation": "cat=",
+    "contenu": "catabolisme"
+  },
+  {
+    "abreviation": "ana=",
+    "contenu": "anabolisme"
+  },
+  {
+    "abreviation": "rrpt",
+    "contenu": "reproduction"
+  },
+  {
+    "abreviation": "cov=",
+    "contenu": "convertit"
+  },
+  {
+    "abreviation": "covt=",
+    "contenu": "conversion"
+  },
+  {
+    "abreviation": "cos=",
+    "contenu": "conserve"
+  },
+  {
+    "abreviation": "cost=",
+    "contenu": "conservation"
+  },
+  {
+    "abreviation": "cosé=",
+    "contenu": "conservé"
+  },
+  {
+    "abreviation": "trf=",
+    "contenu": "transfert"
+  },
+  {
+    "abreviation": "CV=",
+    "contenu": "Cette"
+  },
+  {
+    "abreviation": "lox=",
+    "contenu": "l'oxydation"
+  },
+  {
+    "abreviation": "dox=",
+    "contenu": "d'oxydation"
+  },
+  {
+    "abreviation": "shh",
+    "contenu": "schéma"
+  },
+  {
+    "abreviation": "oxé=",
+    "contenu": "oxydé"
+  },
+  {
+    "abreviation": "rd=",
+    "contenu": "réduit"
+  },
+  {
+    "abreviation": "rdt=",
+    "contenu": "réduction"
+  },
+  {
+    "abreviation": "fç",
+    "contenu": "façon"
+  },
+  {
+    "abreviation": "idpa",
+    "contenu": "indispensable"
+  },
+  {
+    "abreviation": "cyp=",
+    "contenu": "cytoplasme",
+    "to_del": true
+  },
+  {
+    "abreviation": "cyo=",
+    "contenu": "cytosol",
+    "to_del": true
+  },
+  {
+    "abreviation": "cyd=",
+    "contenu": "cytodiérèse",
+    "to_del": true
+  },
+  {
+    "abreviation": "eua=",
+    "contenu": "eucaryote",
+    "to_del": true
+  },
+  {
+    "abreviation": "proa=",
+    "contenu": "procaryote",
+    "to_del": true
+  },
+  {
+    "abreviation": "ph=",
+    "contenu": "pH"
+  },
+  {
+    "abreviation": "fmt",
+    "contenu": "formation"
+  },
+  {
+    "abreviation": "fm=",
+    "contenu": "forme"
+  },
+  {
+    "abreviation": "fmé=",
+    "contenu": "formé"
+  },
+  {
+    "abreviation": "ré=",
+    "contenu": "réversible"
+  },
+  {
+    "abreviation": "cho=",
+    "contenu": "cholestérol",
+    "to_del": true
+  },
+  {
+    "abreviation": "iré=",
+    "contenu": "irréversible"
+  },
+  {
+    "abreviation": "cpd",
+    "contenu": "cependant"
+  },
+  {
+    "abreviation": "boxt=",
+    "contenu": "β-oxydation",
+    "to_del": true
+  },
+  {
+    "abreviation": "lly=",
+    "contenu": "lipolyse",
+    "to_del": true
+  },
+  {
+    "abreviation": "ttt",
+    "contenu": "triglycéride"
+  },
+  {
+    "abreviation": "itv=",
+    "contenu": "intervient"
+  },
+  {
+    "abreviation": "itvt=",
+    "contenu": "intervention"
+  },
+  {
+    "abreviation": "ady=",
+    "contenu": "adipocyte",
+    "to_del": true
+  },
+  {
+    "abreviation": "hlSUPP=",
+    "contenu": "hydrolyse",
+    "to_del": true
+  },
+  {
+    "abreviation": "hlé=",
+    "contenu": "hydrolysé",
+    "to_del": true
+  },
+  {
+    "abreviation": "pec=",
+    "contenu": "pris en charge"
+  },
+  {
+    "abreviation": "psec=",
+    "contenu": "prise en charge"
+  },
+  {
+    "abreviation": "cirt=",
+    "contenu": "circulation"
+  },
+  {
+    "abreviation": "avv=",
+    "contenu": "active",
+    "to_del": true
+  },
+  {
+    "abreviation": "avvt=",
+    "contenu": "activation",
+    "to_del": true
+  },
+  {
+    "abreviation": "ck=",
+    "contenu": "cycle de Krebs",
+    "to_del": true
+  },
+  {
+    "abreviation": "catq=",
+    "contenu": "catabolique",
+    "to_del": true
+  },
+  {
+    "abreviation": "anaq=",
+    "contenu": "anabolique",
+    "to_del": true
+  },
+  {
+    "abreviation": "tfé",
+    "contenu": "transformé"
+  },
+  {
+    "abreviation": "avvé=",
+    "contenu": "activé",
+    "to_del": true
+  },
+  {
+    "abreviation": "shé=",
+    "contenu": "synthétisé",
+    "to_del": true
+  },
+  {
+    "abreviation": "pri=",
+    "contenu": "principal",
+    "to_del": true
+  },
+  {
+    "abreviation": "prim=",
+    "contenu": "principalement",
+    "to_del": true
+  },
+  {
+    "abreviation": "néog=",
+    "contenu": "néoglucogenèse",
+    "to_del": true
+  },
+  {
+    "abreviation": "héq=",
+    "contenu": "hépatique",
+    "to_del": true
+  },
+  {
+    "abreviation": "cCB=",
+    "contenu": "cycle de Calvin-Benson",
+    "to_del": true
+  },
+  {
+    "abreviation": "shr=",
+    "contenu": "synthétiser",
+    "to_del": true
+  },
+  {
+    "abreviation": "trré=",
+    "contenu": "transporté",
+    "to_del": true
+  },
+  {
+    "abreviation": "Ca",
+    "contenu": "Ça",
+    "to_del": false
+  },
+  {
+    "abreviation": "ars=",
+    "contenu": "apprentissage"
+  },
+  {
+    "abreviation": "ogn=",
+    "contenu": "organe"
+  },
+  {
+    "abreviation": "dpt=",
+    "contenu": "disposition",
+    "to_del": true
+  },
+  {
+    "abreviation": "lu=",
+    "contenu": "lumière"
+  },
+  {
+    "abreviation": "-h=",
+    "contenu": "→ 【time:medium】",
+    "to_del": true
+  },
+  {
+    "abreviation": "pb",
+    "contenu": "problème"
+  },
+  {
+    "abreviation": "mip=",
+    "contenu": "microscope photonique",
+    "to_del": true
+  },
+  {
+    "abreviation": "acoeza=",
+    "contenu": "acétyl-coenzyme A",
+    "to_del": true
+  },
+  {
+    "abreviation": "acoa=",
+    "contenu": "acétyl-CoA"
+  },
+  {
+    "abreviation": "coa=",
+    "contenu": "coenzyme A",
+    "to_del": true
+  },
+  {
+    "abreviation": "aycoa=",
+    "contenu": "acyl-CoA",
+    "to_del": true
+  },
+  {
+    "abreviation": "aycoeza=",
+    "contenu": "acyl-coenzyme A",
+    "to_del": true
+  },
+  {
+    "abreviation": "bigo=",
+    "contenu": "bigflo et oli"
+  },
+  {
+    "abreviation": "nbx",
+    "contenu": "nombreux"
+  },
+  {
+    "abreviation": "nbs",
+    "contenu": "nombreuses"
+  },
+  {
+    "abreviation": "T=",
+    "contenu": "température"
+  },
+  {
+    "abreviation": "ps=",
+    "contenu": "pression"
+  },
+  {
+    "abreviation": "ogi=",
+    "contenu": "organisme"
+  },
+  {
+    "abreviation": "ut=",
+    "contenu": "utilise"
+  },
+  {
+    "abreviation": "HHa=",
+    "contenu": "déshydrogénase",
+    "to_del": true
+  },
+  {
+    "abreviation": "Ha=",
+    "contenu": "hydrogénase",
+    "to_del": true
+  },
+  {
+    "abreviation": "cba=",
+    "contenu": "carboxylase",
+    "to_del": true
+  },
+  {
+    "abreviation": "ccba=",
+    "contenu": "décarboxylase",
+    "to_del": true
+  },
+  {
+    "abreviation": "vi=",
+    "contenu": "vitamine"
+  },
+  {
+    "abreviation": "pyr=",
+    "contenu": "pyruvate",
+    "to_del": true
+  },
+  {
+    "abreviation": "tqt",
+    "contenu": "t'inquiète"
+  },
+  {
+    "abreviation": "hd=",
+    "contenu": "hydrate",
+    "to_del": true
+  },
+  {
+    "abreviation": "hhd=",
+    "contenu": "déshydrate",
+    "to_del": true
+  },
+  {
+    "abreviation": "hdt=",
+    "contenu": "hydratation",
+    "to_del": true
+  },
+  {
+    "abreviation": "hhdt=",
+    "contenu": "déshydratation",
+    "to_del": true
+  },
+  {
+    "abreviation": "gm=",
+    "contenu": "généralement"
+  },
+  {
+    "abreviation": "cntp",
+    "contenu": "conditions normales de température et de pression"
+  },
+  {
+    "abreviation": "ctam=",
+    "contenu": "contrairement"
+  },
+  {
+    "abreviation": "cta=",
+    "contenu": "contraire"
+  },
+  {
+    "abreviation": "réa=",
+    "contenu": "réactif",
+    "to_del": true
+  },
+  {
+    "abreviation": "fd=",
+    "contenu": "(2)"
+  },
+  {
+    "abreviation": "fdf=",
+    "contenu": "(3)"
+  },
+  {
+    "abreviation": "f=",
+    "contenu": "(1)",
+    "to_del": true
+  },
+  {
+    "abreviation": "dt=",
+    "contenu": "définition"
+  },
+  {
+    "abreviation": "ms=",
+    "contenu": "mosalingua"
+  },
+  {
+    "abreviation": "'f=",
+    "contenu": "(4)"
+  },
+  {
+    "abreviation": "dc=",
+    "contenu": "donc"
+  },
+  {
+    "abreviation": "rac",
+    "contenu": "raccourci",
+    "to_del": false
+  },
+  {
+    "abreviation": "é@",
+    "contenu": "portugais"
+  },
+  {
+    "abreviation": "&@",
+    "contenu": "anglais"
+  },
+  {
+    "abreviation": "\"@",
+    "contenu": "espagnol"
+  },
+  {
+    "abreviation": "tbp=",
+    "contenu": "tableau périodique"
+  },
+  {
+    "abreviation": "rv=",
+    "contenu": "révision"
+  },
+  {
+    "abreviation": "da=",
+    "contenu": "d'ailleurs"
+  },
+  {
+    "abreviation": "mailpapa=",
+    "contenu": "michelhauuy@hotmail.com"
+  },
+  {
+    "abreviation": "mailmaman=",
+    "contenu": "monique.hauuy@gmail.com"
+  },
+  {
+    "abreviation": "gp=",
+    "contenu": "groupe"
+  },
+  {
+    "abreviation": "qq=",
+    "contenu": "quelque"
+  },
+  {
+    "abreviation": "qqc",
+    "contenu": "quelque chose"
+  },
+  {
+    "abreviation": "éléé=",
+    "contenu": "électronégativité",
+    "to_del": true
+  },
+  {
+    "abreviation": "nn",
+    "contenu": "nous"
+  },
+  {
+    "abreviation": "vv",
+    "contenu": "vous"
+  },
+  {
+    "abreviation": "ié",
+    "contenu": "installé"
+  },
+  {
+    "abreviation": "dsl",
+    "contenu": "désolé"
+  },
+  {
+    "abreviation": "cop=",
+    "contenu": "complet"
+  },
+  {
+    "abreviation": "copm",
+    "contenu": "complètement"
+  },
+  {
+    "abreviation": "fi=",
+    "contenu": "final"
+  },
+  {
+    "abreviation": "fim=",
+    "contenu": "finalement"
+  },
+  {
+    "abreviation": "vm=",
+    "contenu": "vraiment"
+  },
+  {
+    "abreviation": "iié",
+    "contenu": "réinstallé"
+  },
+  {
+    "abreviation": "ju=",
+    "contenu": "juste"
+  },
+  {
+    "abreviation": "mt=",
+    "contenu": "matière"
+  },
+  {
+    "abreviation": "spém=",
+    "contenu": "spécialement"
+  },
+  {
+    "abreviation": "heum",
+    "contenu": "heureusement"
+  },
+  {
+    "abreviation": "to=",
+    "contenu": "trop"
+  },
+  {
+    "abreviation": "mtq=",
+    "contenu": "métallique"
+  },
+  {
+    "abreviation": ";::=",
+    "contenu": "【key:⌫ code:51】=【key:→ code:124】",
+    "to_del": true
+  },
+  {
+    "abreviation": "nom=",
+    "contenu": "normalement"
+  },
+  {
+    "abreviation": "no=",
+    "contenu": "normal"
+  },
+  {
+    "abreviation": "d=",
+    "contenu": "【date:full 】",
+    "to_del": true
+  },
+  {
+    "abreviation": "el=",
+    "contenu": "elle"
+  },
+  {
+    "abreviation": "tchy=",
+    "contenu": "télécharger une vidéo youtube"
+  },
+  {
+    "abreviation": "tdt",
+    "contenu": "traduction"
+  },
+  {
+    "abreviation": "tch",
+    "contenu": "télécharger"
+  },
+  {
+    "abreviation": "os=",
+    "contenu": "organise"
+  },
+  {
+    "abreviation": "ost=",
+    "contenu": "organisation"
+  },
+  {
+    "abreviation": "gé=",
+    "contenu": "général"
+  },
+  {
+    "abreviation": "col=",
+    "contenu": "co-learning",
+    "to_del": true
+  },
+  {
+    "abreviation": "yt=",
+    "contenu": "youtube"
+  },
+  {
+    "abreviation": "dv=",
+    "contenu": "devant"
+  },
+  {
+    "abreviation": "'@",
+    "contenu": "italien"
+  },
+  {
+    "abreviation": "px=",
+    "contenu": "par exemple"
+  },
+  {
+    "abreviation": "ssi",
+    "contenu": "si et seulement si"
+  },
+  {
+    "abreviation": "aù=",
+    "contenu": "α",
+    "to_del": false
+  },
+  {
+    "abreviation": "aùù=",
+    "contenu": "Α",
+    "to_del": false
+  },
+  {
+    "abreviation": "bù=",
+    "contenu": "β",
+    "to_del": false
+  },
+  {
+    "abreviation": "bùù=",
+    "contenu": "Β",
+    "to_del": false
+  },
+  {
+    "abreviation": "gù=",
+    "contenu": "γ",
+    "to_del": false
+  },
+  {
+    "abreviation": "gùù=",
+    "contenu": "Γ",
+    "to_del": false
+  },
+  {
+    "abreviation": "dù=",
+    "contenu": "δ",
+    "to_del": false
+  },
+  {
+    "abreviation": "dùù=",
+    "contenu": "Δ",
+    "to_del": false
+  },
+  {
+    "abreviation": "eù=",
+    "contenu": "ε",
+    "to_del": false
+  },
+  {
+    "abreviation": "eùù=",
+    "contenu": "Ε"
+  },
+  {
+    "abreviation": "zù=",
+    "contenu": "ζ"
+  },
+  {
+    "abreviation": "zùù=",
+    "contenu": "Ζ"
+  },
+  {
+    "abreviation": "hù=",
+    "contenu": "η"
+  },
+  {
+    "abreviation": "hùù=",
+    "contenu": "Η"
+  },
+  {
+    "abreviation": "àù=",
+    "contenu": "θ"
+  },
+  {
+    "abreviation": "àùù=",
+    "contenu": "Θ"
+  },
+  {
+    "abreviation": "iù=",
+    "contenu": "ι"
+  },
+  {
+    "abreviation": "iùù=",
+    "contenu": "Ι"
+  },
+  {
+    "abreviation": "kù=",
+    "contenu": "κ"
+  },
+  {
+    "abreviation": "kùù=",
+    "contenu": "Κ"
+  },
+  {
+    "abreviation": "lù=",
+    "contenu": "λ"
+  },
+  {
+    "abreviation": "lùù=",
+    "contenu": "Λ"
+  },
+  {
+    "abreviation": "mù=",
+    "contenu": "μ"
+  },
+  {
+    "abreviation": "mùù=",
+    "contenu": "Μ"
+  },
+  {
+    "abreviation": "nù=",
+    "contenu": "ν"
+  },
+  {
+    "abreviation": "nùù=",
+    "contenu": "Ν"
+  },
+  {
+    "abreviation": "cù=",
+    "contenu": "ξ"
+  },
+  {
+    "abreviation": "cùù=",
+    "contenu": "Ξ"
+  },
+  {
+    "abreviation": "où=",
+    "contenu": "ο"
+  },
+  {
+    "abreviation": "oùù=",
+    "contenu": "Ο"
+  },
+  {
+    "abreviation": "pù=",
+    "contenu": "π"
+  },
+  {
+    "abreviation": "pùù=",
+    "contenu": "Π"
+  },
+  {
+    "abreviation": "rù=",
+    "contenu": "ρ"
+  },
+  {
+    "abreviation": "rùù=",
+    "contenu": "Ρ"
+  },
+  {
+    "abreviation": "sù=",
+    "contenu": "σ"
+  },
+  {
+    "abreviation": "sùù=",
+    "contenu": "Σ"
+  },
+  {
+    "abreviation": "tù=",
+    "contenu": "τ"
+  },
+  {
+    "abreviation": "tùù=",
+    "contenu": "Τ"
+  },
+  {
+    "abreviation": "uù=",
+    "contenu": "υ"
+  },
+  {
+    "abreviation": "uùù=",
+    "contenu": "Υ"
+  },
+  {
+    "abreviation": "fù=",
+    "contenu": "ϕ"
+  },
+  {
+    "abreviation": "fùù=",
+    "contenu": "Φ"
+  },
+  {
+    "abreviation": "xù=",
+    "contenu": "χ"
+  },
+  {
+    "abreviation": "xùù=",
+    "contenu": "Χ"
+  },
+  {
+    "abreviation": "yù=",
+    "contenu": "ψ"
+  },
+  {
+    "abreviation": "yùù=",
+    "contenu": "Ψ"
+  },
+  {
+    "abreviation": "wù=",
+    "contenu": "ω"
+  },
+  {
+    "abreviation": "wùù=",
+    "contenu": "Ω"
+  },
+  {
+    "abreviation": "is=",
+    "contenu": "existe"
+  },
+  {
+    "abreviation": "raym",
+    "contenu": "rayonnement"
+  },
+  {
+    "abreviation": "élom",
+    "contenu": "électromagnétique"
+  },
+  {
+    "abreviation": "lr",
+    "contenu": "longueur"
+  },
+  {
+    "abreviation": "(@",
+    "contenu": "allemand"
+  },
+  {
+    "abreviation": "th=",
+    "contenu": "théorème"
+  },
+  {
+    "abreviation": "tq=",
+    "contenu": "tel que"
+  },
+  {
+    "abreviation": "tqe=",
+    "contenu": "telle que"
+  },
+  {
+    "abreviation": "tqs=",
+    "contenu": "tels que"
+  },
+  {
+    "abreviation": "tqes=",
+    "contenu": "telles que"
+  },
+  {
+    "abreviation": "ga=",
+    "contenu": "gauche"
+  },
+  {
+    "abreviation": "dr=",
+    "contenu": "droit"
+  },
+  {
+    "abreviation": "dre=",
+    "contenu": "droite"
+  },
+  {
+    "abreviation": "ly=",
+    "contenu": "lyrics"
+  },
+  {
+    "abreviation": ")-=",
+    "contenu": "【key:⌫ code:51 count:3】[$$]\\longrightarrow[/$$]",
+    "to_del": true
+  },
+  {
+    "abreviation": "mc=",
+    "contenu": "minecraft"
+  },
+  {
+    "abreviation": "isd=",
+    "contenu": "is:due",
+    "to_del": true
+  },
+  {
+    "abreviation": "eo=",
+    "contenu": "[et / ou]"
+  },
+  {
+    "abreviation": "ram=",
+    "contenu": "rapidement"
+  },
+  {
+    "abreviation": "jj&",
+    "contenu": "lundi"
+  },
+  {
+    "abreviation": "jjé",
+    "contenu": "mardi"
+  },
+  {
+    "abreviation": "jj\"",
+    "contenu": "mercredi"
+  },
+  {
+    "abreviation": "jj'",
+    "contenu": "jeudi"
+  },
+  {
+    "abreviation": "jj(",
+    "contenu": "vendredi"
+  },
+  {
+    "abreviation": "jj§",
+    "contenu": "samedi"
+  },
+  {
+    "abreviation": "jjè",
+    "contenu": "dimanche"
+  },
+  {
+    "abreviation": "er=",
+    "contenu": "exercice"
+  },
+  {
+    "abreviation": "lenv",
+    "contenu": "l'environnement"
+  },
+  {
+    "abreviation": "coo",
+    "contenu": "coordonnée"
+  },
+  {
+    "abreviation": "sb=",
+    "contenu": "symbole"
+  },
+  {
+    "abreviation": "en=",
+    "contenu": "anglais"
+  },
+  {
+    "abreviation": "fr=",
+    "contenu": "français"
+  },
+  {
+    "abreviation": "fp=",
+    "contenu": "printf",
+    "to_del": true
+  },
+  {
+    "abreviation": "fs=",
+    "contenu": "scanf",
+    "to_del": true
+  },
+  {
+    "abreviation": "rpm=",
+    "contenu": "respectivement",
+    "to_del": true
+  },
+  {
+    "abreviation": "str=",
+    "contenu": "structure"
+  },
+  {
+    "abreviation": "innr=",
+    "contenu": "initialiser",
+    "to_del": true
+  },
+  {
+    "abreviation": "bbt",
+    "contenu": "bibliothèque"
+  },
+  {
+    "abreviation": "ptt=",
+    "contenu": "prototype"
+  },
+  {
+    "abreviation": "pcm=",
+    "contenu": "précisément"
+  },
+  {
+    "abreviation": "pllt=",
+    "contenu": "pollinisation"
+  },
+  {
+    "abreviation": "As=",
+    "contenu": "Angiosperme"
+  },
+  {
+    "abreviation": "rac=",
+    "contenu": "raccourci"
+  },
+  {
+    "abreviation": "+-=",
+    "contenu": "±"
+  },
+  {
+    "abreviation": "x=",
+    "contenu": "×"
+  },
+  {
+    "abreviation": "<-=",
+    "contenu": "←"
+  },
+  {
+    "abreviation": "=>=",
+    "contenu": "⟹"
+  },
+  {
+    "abreviation": "=<=",
+    "contenu": "⟸"
+  },
+  {
+    "abreviation": "=<>=",
+    "contenu": "⟺"
+  },
+  {
+    "abreviation": "<>=",
+    "contenu": "⇌"
+  },
+  {
+    "abreviation": "<>>=",
+    "contenu": "⇄"
+  },
+  {
+    "abreviation": "<->=",
+    "contenu": "↔︎"
+  },
+  {
+    "abreviation": "apa=",
+    "contenu": "∈"
+  },
+  {
+    "abreviation": "apaa=",
+    "contenu": "∉"
+  },
+  {
+    "abreviation": "NN=",
+    "contenu": "ℕ"
+  },
+  {
+    "abreviation": "ZZ=",
+    "contenu": "ℤ"
+  },
+  {
+    "abreviation": "DD=",
+    "contenu": "𝔻"
+  },
+  {
+    "abreviation": "QQ=",
+    "contenu": "ℚ"
+  },
+  {
+    "abreviation": "RR=",
+    "contenu": "ℝ"
+  },
+  {
+    "abreviation": "CC=",
+    "contenu": "ℂ"
+  },
+  {
+    "abreviation": "qqs=",
+    "contenu": "∀"
+  },
+  {
+    "abreviation": "iee=",
+    "contenu": "∃"
+  },
+  {
+    "abreviation": "let=",
+    "contenu": "∧"
+  },
+  {
+    "abreviation": "lou=",
+    "contenu": "∨"
+  },
+  {
+    "abreviation": "inds=",
+    "contenu": "⊂"
+  },
+  {
+    "abreviation": "inter=",
+    "contenu": "∩"
+  },
+  {
+    "abreviation": "iinds=",
+    "contenu": "⊄"
+  },
+  {
+    "abreviation": "uion=",
+    "contenu": "∪"
+  },
+  {
+    "abreviation": "indseg=",
+    "contenu": "⊆"
+  },
+  {
+    "abreviation": "->=",
+    "contenu": "→"
+  },
+  {
+    "abreviation": "°=",
+    "contenu": "∘"
+  },
+  {
+    "abreviation": "'-=",
+    "contenu": "↦"
+  },
+  {
+    "abreviation": "<--=",
+    "contenu": "←"
+  },
+  {
+    "abreviation": "))=",
+    "contenu": "○"
+  },
+  {
+    "abreviation": "prls=",
+    "contenu": "∝"
+  },
+  {
+    "abreviation": "h-=",
+    "contenu": "ℏ"
+  },
+  {
+    "abreviation": "inté=",
+    "contenu": "∫"
+  },
+  {
+    "abreviation": "cg=",
+    "contenu": "≡"
+  },
+  {
+    "abreviation": "ccg=",
+    "contenu": "≢"
+  },
+  {
+    "abreviation": "dép=",
+    "contenu": "∂"
+  },
+  {
+    "abreviation": "dirt=",
+    "contenu": "direction"
+  },
+  {
+    "abreviation": "pll=",
+    "contenu": "parallèle"
+  },
+  {
+    "abreviation": "ppa=",
+    "contenu": "perpendiculaire"
+  },
+  {
+    "abreviation": ";=",
+    "contenu": "·"
+  },
+  {
+    "abreviation": "r=",
+    "contenu": "(irrégulier)"
+  },
+  {
+    "abreviation": "-)=",
+    "contenu": "-)\n\n@\n\n@\n\n@\n\n-\n"
+  },
+  {
+    "abreviation": "---=",
+    "contenu": "―[]→"
+  },
+  {
+    "abreviation": "o-=",
+    "contenu": "ō"
+  },
+  {
+    "abreviation": "&:é=",
+    "contenu": "½"
+  },
+  {
+    "abreviation": "&:\"=",
+    "contenu": "⅓"
+  },
+  {
+    "abreviation": "é:\"=",
+    "contenu": "⅔"
+  },
+  {
+    "abreviation": "&:'=",
+    "contenu": "¼"
+  },
+  {
+    "abreviation": "\":'=",
+    "contenu": "¾"
+  },
+  {
+    "abreviation": "&:(=",
+    "contenu": "⅕"
+  },
+  {
+    "abreviation": "é:(=",
+    "contenu": "⅖"
+  },
+  {
+    "abreviation": "\":(=",
+    "contenu": "⅗"
+  },
+  {
+    "abreviation": "':(=",
+    "contenu": "⅘"
+  },
+  {
+    "abreviation": "&:§=",
+    "contenu": "⅙"
+  },
+  {
+    "abreviation": "(:§=",
+    "contenu": "⅚"
+  },
+  {
+    "abreviation": "&:è=",
+    "contenu": "⅐"
+  },
+  {
+    "abreviation": "&:!=",
+    "contenu": "⅛"
+  },
+  {
+    "abreviation": "\":!=",
+    "contenu": "⅜"
+  },
+  {
+    "abreviation": "(:!=",
+    "contenu": "⅝"
+  },
+  {
+    "abreviation": "è:!=",
+    "contenu": "⅞"
+  },
+  {
+    "abreviation": "&:ç=",
+    "contenu": "⅑"
+  },
+  {
+    "abreviation": "&:&à=",
+    "contenu": "⅒"
+  },
+  {
+    "abreviation": "à:\"=",
+    "contenu": "↉"
+  },
+  {
+    "abreviation": "1/=",
+    "contenu": "⅟"
+  },
+  {
+    "abreviation": "o'=",
+    "contenu": "ó"
+  },
+  {
+    "abreviation": "i'=",
+    "contenu": "í"
+  },
+  {
+    "abreviation": "ss=",
+    "contenu": "simple"
+  },
+  {
+    "abreviation": "us=",
+    "contenu": "(US)"
+  },
+  {
+    "abreviation": "uk=",
+    "contenu": "(UK)"
+  },
+  {
+    "abreviation": "(f=",
+    "contenu": "(5)"
+  },
+  {
+    "abreviation": "§f=",
+    "contenu": "(6)"
+  },
+  {
+    "abreviation": "apm=",
+    "contenu": "apparemment"
+  },
+  {
+    "abreviation": "--=",
+    "contenu": "―"
+  },
+  {
+    "abreviation": "-&=",
+    "contenu": "↑"
+  },
+  {
+    "abreviation": "-é=",
+    "contenu": "↓"
+  },
+  {
+    "abreviation": "vvm=",
+    "contenu": "voie métabolique"
+  },
+  {
+    "abreviation": "vvms=",
+    "contenu": "voies métaboliques"
+  },
+  {
+    "abreviation": "crt=",
+    "contenu": "correction"
+  },
+  {
+    "abreviation": "prt=",
+    "contenu": "priorité"
+  },
+  {
+    "abreviation": "rr=",
+    "contenu": "(2 irréguliers)"
+  },
+  {
+    "abreviation": "rrr=",
+    "contenu": "(3 irréguliers)"
+  },
+  {
+    "abreviation": "cmd=",
+    "contenu": "⌘"
+  },
+  {
+    "abreviation": "opt=",
+    "contenu": "⌥"
+  },
+  {
+    "abreviation": "shi=",
+    "contenu": "⇧"
+  },
+  {
+    "abreviation": "rea=",
+    "contenu": "⌫"
+  },
+  {
+    "abreviation": "$ù=",
+    "contenu": "↵"
+  },
+  {
+    "abreviation": "esp=",
+    "contenu": "␣"
+  },
+  {
+    "abreviation": "vpp=",
+    "contenu": "(verbe prépositionnel)"
+  },
+  {
+    "abreviation": "mailfac=",
+    "contenu": "quentin.hauuy@etu.unice.fr"
+  },
+  {
+    "abreviation": "m$=",
+    "contenu": "minute"
+  },
+  {
+    "abreviation": "s$=",
+    "contenu": "seconde"
+  },
+  {
+    "abreviation": "Aè=",
+    "contenu": "À"
+  },
+  {
+    "abreviation": "gts=",
+    "contenu": "grosses têtes"
+  },
+  {
+    "abreviation": "pdm=",
+    "contenu": "¶"
+  },
+  {
+    "abreviation": "esc=",
+    "contenu": "⎋"
+  },
+  {
+    "abreviation": "vf:=",
+    "contenu": "::vrai / faux}}"
+  },
+  {
+    "abreviation": "osé=",
+    "contenu": "organisé"
+  },
+  {
+    "abreviation": "év=",
+    "contenu": "évolue"
+  },
+  {
+    "abreviation": "évt=",
+    "contenu": "évolution"
+  },
+  {
+    "abreviation": "bt=",
+    "contenu": "bactérie"
+  },
+  {
+    "abreviation": "&p=",
+    "contenu": "(1 pluriel)"
+  },
+  {
+    "abreviation": "ép=",
+    "contenu": "(2 pluriels)"
+  },
+  {
+    "abreviation": "\"p=",
+    "contenu": "(3 pluriels)"
+  },
+  {
+    "abreviation": "bis=",
+    "contenu": "biosynthèse"
+  },
+  {
+    "abreviation": "stm=",
+    "contenu": "strictement"
+  },
+  {
+    "abreviation": "cs=",
+    "contenu": "croissant"
+  },
+  {
+    "abreviation": "ccs=",
+    "contenu": "décroissant"
+  },
+  {
+    "abreviation": "tch\"=",
+    "contenu": "télécharger mp3"
+  },
+  {
+    "abreviation": "gf=",
+    "contenu": "(2 genres)"
+  },
+  {
+    "abreviation": "bsd=",
+    "contenu": "brosser les dents"
+  },
+  {
+    "abreviation": "sdbb=",
+    "contenu": "se débarbouiller"
+  },
+  {
+    "abreviation": "eh=",
+    "contenu": "exhaustif"
+  },
+  {
+    "abreviation": "mdp=",
+    "contenu": "mot de passe"
+  },
+  {
+    "abreviation": "u'=",
+    "contenu": "ú"
+  },
+  {
+    "abreviation": "ùj=",
+    "contenu": "ʒ"
+  },
+  {
+    "abreviation": "ùch=",
+    "contenu": "ʃ"
+  },
+  {
+    "abreviation": "ùgn=",
+    "contenu": "ɲ"
+  },
+  {
+    "abreviation": "ùng=",
+    "contenu": "ŋ"
+  },
+  {
+    "abreviation": "ùr=",
+    "contenu": "ʁ"
+  },
+  {
+    "abreviation": "ùa=",
+    "contenu": "ɑ"
+  },
+  {
+    "abreviation": "ùè=",
+    "contenu": "ɛ"
+  },
+  {
+    "abreviation": "ùo=",
+    "contenu": "ɔ"
+  },
+  {
+    "abreviation": "ùe=",
+    "contenu": "ə"
+  },
+  {
+    "abreviation": "ùan=",
+    "contenu": "ɑ̃"
+  },
+  {
+    "abreviation": "ùon=",
+    "contenu": "ɔ̃"
+  },
+  {
+    "abreviation": "ùin=",
+    "contenu": "ɛ̃"
+  },
+  {
+    "abreviation": "ùun=",
+    "contenu": "œ̃"
+  },
+  {
+    "abreviation": "ùth=",
+    "contenu": "ð"
+  },
+  {
+    "abreviation": "ùù=",
+    "contenu": "ː"
+  },
+  {
+    "abreviation": "ùi=",
+    "contenu": "ɪ"
+  },
+  {
+    "abreviation": "ùeuu=",
+    "contenu": "ɜ"
+  },
+  {
+    "abreviation": "ùA=",
+    "contenu": "ʌ"
+  },
+  {
+    "abreviation": "ù'=",
+    "contenu": "ˈ"
+  },
+  {
+    "abreviation": "ù''=",
+    "contenu": "ˌ"
+  },
+  {
+    "abreviation": "ùthh=",
+    "contenu": "θ"
+  },
+  {
+    "abreviation": "ùou=",
+    "contenu": "ʊ"
+  },
+  {
+    "abreviation": "ùeur=",
+    "contenu": "ɝ"
+  },
+  {
+    "abreviation": "ùl=",
+    "contenu": "ɫ"
+  },
+  {
+    "abreviation": "ùoh=",
+    "contenu": "ɒ"
+  },
+  {
+    "abreviation": "na=",
+    "contenu": "nationalité"
+  },
+  {
+    "abreviation": "vnu=",
+    "contenu": "valeurs nutritionnelles"
+  },
+  {
+    "abreviation": "tdc=",
+    "contenu": "tables du crous"
+  },
+  {
+    "abreviation": "hq=",
+    "contenu": "hq911194【key:⇥ code:48】Q9u7e4n0t1i9n8"
+  },
+  {
+    "abreviation": "mbb=",
+    "contenu": "\\mathbb{}"
+  },
+  {
+    "abreviation": "lé=",
+    "contenu": "\\acute{e}"
+  },
+  {
+    "abreviation": "<ma=",
+    "contenu": "Mathématiques - Approfondissements"
+  },
+  {
+    "abreviation": "<mf=",
+    "contenu": "Mathématiques - Fondements"
+  },
+  {
+    "abreviation": "<mc=",
+    "contenu": "Mathématiques - Compléments"
+  },
+  {
+    "abreviation": "<bi=",
+    "contenu": "Bases de l'informatique"
+  },
+  {
+    "abreviation": "<en=",
+    "contenu": "Électronique numérique"
+  },
+  {
+    "abreviation": "edt=",
+    "contenu": "emploi du temps"
+  },
+  {
+    "abreviation": "<ct=",
+    "contenu": "Compétence transversale"
+  },
+  {
+    "abreviation": "<cts=",
+    "contenu": "Compétences transversales"
+  },
+  {
+    "abreviation": "ora=",
+    "contenu": "\\overrightarrow{}"
+  },
+  {
+    "abreviation": "pr:=",
+    "contenu": "::prénom}}"
+  },
+  {
+    "abreviation": "tdp=",
+    "contenu": "test de positionnement"
+  },
+  {
+    "abreviation": "tdps=",
+    "contenu": "tests de positionnement"
+  },
+  {
+    "abreviation": "log=",
+    "contenu": "logarithme"
+  },
+  {
+    "abreviation": "BB=",
+    "contenu": "𝔹"
+  },
+  {
+    "abreviation": "ssm=",
+    "contenu": "simplement"
+  },
+  {
+    "abreviation": "coe=",
+    "contenu": "coefficient"
+  },
+  {
+    "abreviation": "dire=",
+    "contenu": "directeur"
+  },
+  {
+    "abreviation": "bot=",
+    "contenu": "⊥"
+  },
+  {
+    "abreviation": "ùu=",
+    "contenu": "ɥ"
+  },
+  {
+    "abreviation": "or=",
+    "contenu": "orthographe"
+  },
+  {
+    "abreviation": "mbr=",
+    "contenu": "\\mathbb{R}"
+  },
+  {
+    "abreviation": "mbn=",
+    "contenu": "\\mathbb{N}"
+  },
+  {
+    "abreviation": "ria=",
+    "contenu": "\\rightarrow"
+  },
+  {
+    "abreviation": "mps=",
+    "contenu": "\\mapsto"
+  },
+  {
+    "abreviation": "divv=",
+    "contenu": "division euclidienne"
+  },
+  {
+    "abreviation": "mbz=",
+    "contenu": "\\mathbb{Z}"
+  },
+  {
+    "abreviation": "dvv=",
+    "contenu": "∤"
+  },
+  {
+    "abreviation": "vàv=",
+    "contenu": "vis-à-vis"
+  },
+  {
+    "abreviation": "sim=",
+    "contenu": "simultanément"
+  },
+  {
+    "abreviation": "pdt=",
+    "contenu": "page de transfert"
+  },
+  {
+    "abreviation": "??=",
+    "contenu": "⸮"
+  },
+  {
+    "abreviation": "tdv=",
+    "contenu": "table de vérité"
+  },
+  {
+    "abreviation": "avant : sl=",
+    "contenu": "système linéaire"
+  },
+  {
+    "abreviation": "sls=",
+    "contenu": "systèmes linéaires"
+  },
+  {
+    "abreviation": "éql=",
+    "contenu": "équation linéaire"
+  },
+  {
+    "abreviation": "éqls=",
+    "contenu": "équations linéaires"
+  },
+  {
+    "abreviation": "aco=",
+    "contenu": "\\left\\{\\begin{matrix} \\\\ \\end{matrix}\\right."
+  },
+  {
+    "abreviation": "met=",
+    "contenu": "\\land"
+  },
+  {
+    "abreviation": "mou=",
+    "contenu": "\\lor"
+  },
+  {
+    "abreviation": "mno=",
+    "contenu": "\\lnot"
+  },
+  {
+    "abreviation": "dkt=",
+    "contenu": "/Users/quentinhauuy/Desktop/"
+  },
+  {
+    "abreviation": "mbq=",
+    "contenu": "\\mathbb{Q}"
+  },
+  {
+    "abreviation": "(x=",
+    "contenu": "【key:⌫ code:51】[X]"
+  },
+  {
+    "abreviation": "mbc=",
+    "contenu": "\\mathbb{C}"
+  },
+  {
+    "abreviation": "mbk=",
+    "contenu": "\\mathbb{K}"
+  },
+  {
+    "abreviation": "k(x=",
+    "contenu": "\\mathbb{K}[X]"
+  },
+  {
+    "abreviation": "iu=",
+    "contenu": "\\in"
+  },
+  {
+    "abreviation": "||=",
+    "contenu": "\\ |\\ "
+  },
+  {
+    "abreviation": "prl=",
+    "contenu": "proportionnel"
+  },
+  {
+    "abreviation": "p$=",
+    "contenu": "polynôme"
+  },
+  {
+    "abreviation": "ntt=",
+    "contenu": "notation"
+  },
+  {
+    "abreviation": "adt=",
+    "contenu": "addition"
+  },
+  {
+    "abreviation": "myg=",
+    "contenu": "mythologie grecque"
+  },
+  {
+    "abreviation": "tfa=",
+    "contenu": "théorème fondamental de l'arithmétique"
+  },
+  {
+    "abreviation": "dap=",
+    "contenu": "d'après"
+  },
+  {
+    "abreviation": "ws=",
+    "contenu": "whatsapp"
+  },
+  {
+    "abreviation": "séql=",
+    "contenu": "système d'équations linéaires"
+  },
+  {
+    "abreviation": "séqls=",
+    "contenu": "systèmes d'équations linéaires"
+  },
+  {
+    "abreviation": "<ea=",
+    "contenu": "Électronique analogique"
+  },
+  {
+    "abreviation": "<pi=",
+    "contenu": "Programmation impérative en Python"
+  },
+  {
+    "abreviation": "<su=",
+    "contenu": "Systèmes : utilisation d'Unix et programmation Shell"
+  },
+  {
+    "abreviation": "inf=",
+    "contenu": "inférieur"
+  },
+  {
+    "abreviation": "sup=",
+    "contenu": "supérieur"
+  },
+  {
+    "abreviation": "fom=",
+    "contenu": "forcément"
+  },
+  {
+    "abreviation": "lb=",
+    "contenu": "\\lambda"
+  },
+  {
+    "abreviation": "mnk=",
+    "contenu": "\\mathbf{M}_n(\\mathbb{K})"
+  },
+  {
+    "abreviation": "glnk=",
+    "contenu": "Gl_n(\\mathbb{K})"
+  },
+  {
+    "abreviation": "f,=",
+    "contenu": "\\forall \\,  "
+  },
+  {
+    "abreviation": "mék=",
+    "contenu": "\\mathbf{M}_2(\\mathbb{K})"
+  },
+  {
+    "abreviation": "m\"k=",
+    "contenu": "\\mathbf{M}_3(\\mathbb{K})"
+  },
+  {
+    "abreviation": "gl\"k=",
+    "contenu": "Gl_3(\\mathbb{K})"
+  },
+  {
+    "abreviation": "kev=",
+    "contenu": "\\mathbb{K}-espace \\ vectoriel"
+  },
+  {
+    "abreviation": "cls=",
+    "contenu": "combinaisons linéaires"
+  },
+  {
+    "abreviation": "cl=",
+    "contenu": "combinaison linéaire"
+  },
+  {
+    "abreviation": "ev=",
+    "contenu": "espace vectoriel"
+  },
+  {
+    "abreviation": "evs=",
+    "contenu": "espaces vectoriels"
+  },
+  {
+    "abreviation": "sev=",
+    "contenu": "sous-espace vectoriel"
+  },
+  {
+    "abreviation": "sevs=",
+    "contenu": "sous-espaces vectoriels"
+  },
+  {
+    "abreviation": "rev=",
+    "contenu": "\\mathbb{R}-espace \\ vectoriel"
+  },
+  {
+    "abreviation": "e,=",
+    "contenu": "\\exists \\, "
+  },
+  {
+    "abreviation": "p§=",
+    "contenu": "paragraphe"
+  },
+  {
+    "abreviation": "be&=",
+    "contenu": "\\mathbf{B} = (e_1,...,e_n)"
+  },
+  {
+    "abreviation": "mbfb=",
+    "contenu": "\\mathbf{B}"
+  },
+  {
+    "abreviation": "coob=",
+    "contenu": "coord_{ \\mathbf{B} }("
+  },
+  {
+    "abreviation": "dpl=",
+    "contenu": "déplace"
+  },
+  {
+    "abreviation": "dplm=",
+    "contenu": "déplacement"
+  },
+  {
+    "abreviation": "lat=",
+    "contenu": "LaTeX"
+  },
+  {
+    "abreviation": "io=",
+    "contenu": ":\\in"
+  },
+  {
+    "abreviation": "sst=",
+    "contenu": "simplification"
+  },
+  {
+    "abreviation": "qtt=",
+    "contenu": "quantification"
+  },
+  {
+    "abreviation": ":;=",
+    "contenu": ""
+  },
+  {
+    "abreviation": ":;:=",
+    "contenu": ""
+  },
+  {
+    "abreviation": "dike=",
+    "contenu": "dim_{ \\mathbb{K} } \\,(E)"
+  },
+  {
+    "abreviation": "dik=",
+    "contenu": "dim_{ \\mathbb{K} } \\, ("
+  },
+  {
+    "abreviation": "int=",
+    "contenu": "intérieur"
+  },
+  {
+    "abreviation": "ext=",
+    "contenu": "extérieur"
+  },
+  {
+    "abreviation": "lext=",
+    "contenu": "l'extérieur"
+  },
+  {
+    "abreviation": "lint=",
+    "contenu": "l'intérieur"
+  },
+  {
+    "abreviation": "m-b=",
+    "contenu": "M_{ \\mathbf{B} }("
+  },
+  {
+    "abreviation": "dac=",
+    "contenu": "d'accord"
+  },
+  {
+    "abreviation": "cvt=",
+    "contenu": "convention"
+  },
+  {
+    "abreviation": "mgnq=",
+    "contenu": "magnétique"
+  },
+  {
+    "abreviation": "méa=",
+    "contenu": "mécanique"
+  },
+  {
+    "abreviation": "ifq=",
+    "contenu": "informatique"
+  },
+  {
+    "abreviation": "OS=",
+    "contenu": "système d'exploitation"
+  },
+  {
+    "abreviation": "oeu=",
+    "contenu": "ordinateur"
+  },
+  {
+    "abreviation": "---<=",
+    "contenu": "←[]→"
+  },
+  {
+    "abreviation": "rss=",
+    "contenu": "ressource"
+  },
+  {
+    "abreviation": "non-=",
+    "contenu": "↛"
+  },
+  {
+    "abreviation": "ueu=",
+    "contenu": "utilisateur"
+  },
+  {
+    "abreviation": "OSS=",
+    "contenu": "systèmes d'exploitation"
+  },
+  {
+    "abreviation": "utt=",
+    "contenu": "utilisation"
+  },
+  {
+    "abreviation": "maé=",
+    "contenu": "matériel"
+  },
+  {
+    "abreviation": "ux=",
+    "contenu": "Unix"
+  },
+  {
+    "abreviation": "évm=",
+    "contenu": "évènement"
+  },
+  {
+    "abreviation": "itrt=",
+    "contenu": "interruption"
+  },
+  {
+    "abreviation": "itr=",
+    "contenu": "interrompt"
+  },
+  {
+    "abreviation": "mé=",
+    "contenu": "mémoire"
+  },
+  {
+    "abreviation": "vir=",
+    "contenu": "virtuel"
+  },
+  {
+    "abreviation": "simt=",
+    "contenu": "simulation"
+  },
+  {
+    "abreviation": "dé=",
+    "contenu": "démarre"
+  },
+  {
+    "abreviation": "déa=",
+    "contenu": "démarrage"
+  },
+  {
+    "abreviation": "fh=",
+    "contenu": "fichier"
+  },
+  {
+    "abreviation": "roi=",
+    "contenu": "répertoire"
+  },
+  {
+    "abreviation": "pss=",
+    "contenu": "processus"
+  },
+  {
+    "abreviation": "lga=",
+    "contenu": "langage"
+  },
+  {
+    "abreviation": "ida=",
+    "contenu": "indépendant"
+  },
+  {
+    "abreviation": "rps=",
+    "contenu": "représente"
+  },
+  {
+    "abreviation": "liè=",
+    "contenu": "linéaire"
+  },
+  {
+    "abreviation": "rsa=",
+    "contenu": "résistance"
+  },
+  {
+    "abreviation": "pgt=",
+    "contenu": "programmation"
+  },
+  {
+    "abreviation": "put=",
+    "contenu": "population"
+  },
+  {
+    "abreviation": "tab=",
+    "contenu": "⇥"
+  },
+  {
+    "abreviation": "cox=",
+    "contenu": "connexion"
+  },
+  {
+    "abreviation": "séq=",
+    "contenu": "système d'équations"
+  },
+  {
+    "abreviation": "mat=",
+    "contenu": "matériau"
+  },
+  {
+    "abreviation": "évat=",
+    "contenu": "évaluation"
+  },
+  {
+    "abreviation": "sfm=",
+    "contenu": "suffisamment"
+  },
+  {
+    "abreviation": "rée=",
+    "contenu": "récurrence"
+  },
+  {
+    "abreviation": "éqd=",
+    "contenu": "équation différentielle"
+  },
+  {
+    "abreviation": "éqds=",
+    "contenu": "équations différentielles"
+  },
+  {
+    "abreviation": "eng=",
+    "contenu": "anglicisme"
+  },
+  {
+    "abreviation": "ptee=",
+    "contenu": "peut être"
+  },
+  {
+    "abreviation": "cdc=",
+    "contenu": "chaîne de caractères"
+  },
+  {
+    "abreviation": "cdcs=",
+    "contenu": "chaînes de caractères"
+  },
+  {
+    "abreviation": "sont:=",
+    "contenu": "::sont / ne sont pas}}"
+  },
+  {
+    "abreviation": "fb=",
+    "contenu": "fabrique"
+  },
+  {
+    "abreviation": "fbt=",
+    "contenu": "fabrication"
+  },
+  {
+    "abreviation": "lll=",
+    "contenu": "révisions au lit"
+  },
+  {
+    "abreviation": "aplè=",
+    "contenu": "application linéaire"
+  },
+  {
+    "abreviation": "mpnk=",
+    "contenu": "\\mathbf{M}_{p,n}(\\mathbb{K})"
+  },
+  {
+    "abreviation": "US=",
+    "contenu": "États-Unis"
+  },
+  {
+    "abreviation": "fam=",
+    "contenu": "facilement"
+  },
+  {
+    "abreviation": "ém=",
+    "contenu": "écouter de la musique"
+  },
+  {
+    "abreviation": "bb=",
+    "contenu": "branlette"
+  },
+  {
+    "abreviation": "rva=",
+    "contenu": "révisions anki"
+  },
+  {
+    "abreviation": "UX=",
+    "contenu": "UNIX"
+  },
+  {
+    "abreviation": "co=",
+    "contenu": "connecte"
+  },
+  {
+    "abreviation": "rs=",
+    "contenu": "résultat"
+  },
+  {
+    "abreviation": "fai=",
+    "contenu": "Fairy Tail"
+  },
+  {
+    "abreviation": "uan=",
+    "contenu": "utilisant"
+  },
+  {
+    "abreviation": "opc=",
+    "contenu": "openclassroom"
+  },
+  {
+    "abreviation": "dopc=",
+    "contenu": "d'openclassroom"
+  },
+  {
+    "abreviation": "aub=",
+    "contenu": "au bureau"
+  },
+  {
+    "abreviation": "bgt=",
+    "contenu": "the big bang theory"
+  },
+  {
+    "abreviation": "lueu=",
+    "contenu": "l'utilisateur"
+  },
+  {
+    "abreviation": "pré=",
+    "contenu": "propriétaire"
+  },
+  {
+    "abreviation": "fir=",
+    "contenu": "for i in range("
+  },
+  {
+    "abreviation": "coon=",
+    "contenu": "conjugaison"
+  },
+  {
+    "abreviation": "pn=",
+    "contenu": "Python"
+  },
+  {
+    "abreviation": "fairt=",
+    "contenu": "faire de la tisane"
+  },
+  {
+    "abreviation": "my=",
+    "contenu": "mythologie"
+  },
+  {
+    "abreviation": "sd=",
+    "contenu": "standard"
+  },
+  {
+    "abreviation": "myc=",
+    "contenu": "mcfly et carlito"
+  },
+  {
+    "abreviation": "<bd=",
+    "contenu": "Bases de données"
+  },
+  {
+    "abreviation": "<of=",
+    "contenu": "Outils formels de l'informatique"
+  },
+  {
+    "abreviation": "<iia=",
+    "contenu": "Introduction à l'intelligence artificielle"
+  },
+  {
+    "abreviation": "<sdc=",
+    "contenu": "Structures de données et programmation C"
+  },
+  {
+    "abreviation": "<r=",
+    "contenu": "Programmation en R"
+  },
+  {
+    "abreviation": "d;=",
+    "contenu": "d·"
+  },
+  {
+    "abreviation": "ll=",
+    "contenu": "au lit"
+  },
+  {
+    "abreviation": "l;=",
+    "contenu": "l·"
+  },
+  {
+    "abreviation": "dl=",
+    "contenu": "dl·"
+  },
+  {
+    "abreviation": "a;=",
+    "contenu": "a·"
+  },
+  {
+    "abreviation": "bdd=",
+    "contenu": "base de données"
+  },
+  {
+    "abreviation": "u=",
+    "contenu": "un·e"
+  },
+  {
+    "abreviation": "du=",
+    "contenu": "d'un·e"
+  },
+  {
+    "abreviation": "tou;=",
+    "contenu": "tou·"
+  },
+  {
+    "abreviation": ";s=",
+    "contenu": "·s"
+  },
+  {
+    "abreviation": "KK=",
+    "contenu": "𝕂"
+  },
+  {
+    "abreviation": "s;=",
+    "contenu": "s·"
+  },
+  {
+    "abreviation": "e:=",
+    "contenu": "explique : "
+  },
+  {
+    "abreviation": "rpst=",
+    "contenu": "représentation"
+  },
+  {
+    "abreviation": "chant=",
+    "contenu": "[chanter / réviser des chansons]"
+  },
+  {
+    "abreviation": "pnr=",
+    "contenu": "[Python / R]"
+  },
+  {
+    "abreviation": "pcd=",
+    "contenu": "précédent"
+  },
+  {
+    "abreviation": "cmd:=",
+    "contenu": "::commande}}"
+  },
+  {
+    "abreviation": "algq=",
+    "contenu": "algorithmique"
+  },
+  {
+    "abreviation": "alg=",
+    "contenu": "algorithme"
+  },
+  {
+    "abreviation": "shea=",
+    "contenu": "schéma entités-associations"
+  },
+  {
+    "abreviation": "strd=",
+    "contenu": "structure de données"
+  },
+  {
+    "abreviation": "strds=",
+    "contenu": "structures de données\n"
+  },
+  {
+    "abreviation": "pa:=",
+    "contenu": "anglais\n\n:\n\n\n/{{c1::\n\n}}/"
+  },
+  {
+    "abreviation": "incsd=",
+    "contenu": "#include <stdio.h>\n#include <stdlib.h>\n"
+  },
+  {
+    "abreviation": "UK=",
+    "contenu": "Royaume-Uni"
+  },
+  {
+    "abreviation": "FF=",
+    "contenu": "𝔽"
+  },
+  {
+    "abreviation": "ep=",
+    "contenu": "entreprise"
+  },
+  {
+    "abreviation": "join=",
+    "contenu": "⋈"
+  },
+  {
+    "abreviation": "joindr=",
+    "contenu": "⟖"
+  },
+  {
+    "abreviation": "joinga=",
+    "contenu": "⟕"
+  },
+  {
+    "abreviation": "jointot=",
+    "contenu": "⟗"
+  },
+  {
+    "abreviation": "00=",
+    "contenu": "𝟘"
+  },
+  {
+    "abreviation": "11=",
+    "contenu": "𝟙"
+  },
+  {
+    "abreviation": "pv=",
+    "contenu": "(1 phrasal verb)"
+  },
+  {
+    "abreviation": "fh:=",
+    "contenu": "::fichier}}"
+  },
+  {
+    "abreviation": "épv=",
+    "contenu": "(2 phrasal verbs)"
+  },
+  {
+    "abreviation": "bbt:=",
+    "contenu": "::bibliothèque}}"
+  },
+  {
+    "abreviation": "stf:=",
+    "contenu": "::st - fr}}"
+  },
+  {
+    "abreviation": "hp=",
+    "contenu": "Harry Potter"
+  },
+  {
+    "abreviation": "main=",
+    "contenu": "int main(int argc, char *argv[])"
+  },
+  {
+    "abreviation": "hk=",
+    "contenu": "hollow knight"
+  },
+  {
+    "abreviation": "u-=",
+    "contenu": "ū"
+  },
+  {
+    "abreviation": "gg=",
+    "contenu": "gossip girl"
+  },
+  {
+    "abreviation": "<rt=",
+    "contenu": "Réseaux et télécommunications"
+  },
+  {
+    "abreviation": "<sé=",
+    "contenu": "Systèmes 2 - Mécanismes internes des systèmes d'exploitation"
+  },
+  {
+    "abreviation": "<tw=",
+    "contenu": "Technologies du web"
+  },
+  {
+    "abreviation": "doc=",
+    "contenu": "document"
+  },
+  {
+    "abreviation": "<a&=",
+    "contenu": "Algorithmique 1"
+  },
+  {
+    "abreviation": "clm=",
+    "contenu": "console [Linux / Mac]"
+  },
+  {
+    "abreviation": "tcomt=",
+    "contenu": "télécommunication"
+  },
+  {
+    "abreviation": "<aé=",
+    "contenu": "Algorithmique 2"
+  },
+  {
+    "abreviation": "llm=",
+    "contenu": "laver les mains"
+  },
+  {
+    "abreviation": "éch=",
+    "contenu": "échantillon"
+  },
+  {
+    "abreviation": "htm=",
+    "contenu": "<!DOCTYPE html>\n<html lang=\"fr\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <title></title>\n  <script src=\"https://cdn.tailwindcss.com\"></script>\n</head>\n<body>\n  <script>\n  </script>\n</body>\n</html>\n"
+  },
+  {
+    "abreviation": "br=",
+    "contenu": "【key:⌫ code:51】<br />【key:↩ code:36】"
+  },
+  {
+    "abreviation": "qqn=",
+    "contenu": "quelqu'un"
+  },
+  {
+    "abreviation": "dvpr=",
+    "contenu": "développeur"
+  },
+  {
+    "abreviation": "bdds=",
+    "contenu": "bases de données"
+  },
+  {
+    "abreviation": "htt=",
+    "contenu": "【key:⌫ code:51】http://www."
+  },
+  {
+    "abreviation": "ngr=",
+    "contenu": "navigateur"
+  },
+  {
+    "abreviation": "htts=",
+    "contenu": "【key:⌫ code:51】https://www."
+  },
+  {
+    "abreviation": "iframe=",
+    "contenu": "<iframe width=\"500px\" height=\"500px\" scrolling=\"yes\" frameborder=\"0\" marginheight=\"0\" marginwidth=\"0\" src=\"\" style=\"border: 1px solid black\"></iframe>"
+  },
+  {
+    "abreviation": "posm=",
+    "contenu": "positionnement"
+  },
+  {
+    "abreviation": "nin=",
+    "contenu": "ni no kuni"
+  },
+  {
+    "abreviation": "sas=",
+    "contenu": "sas [musique / poésie]"
+  },
+  {
+    "abreviation": "js=",
+    "contenu": "JavaScript"
+  },
+  {
+    "abreviation": "att=",
+    "contenu": "attribut"
+  },
+  {
+    "abreviation": "mér=",
+    "contenu": "méditer / réfléchir"
+  },
+  {
+    "abreviation": "c'=",
+    "contenu": "ć"
+  },
+  {
+    "abreviation": "tchm=",
+    "contenu": "téléchargement"
+  },
+  {
+    "abreviation": "ngt=",
+    "contenu": "navigation"
+  },
+  {
+    "abreviation": "rét=",
+    "contenu": "réalisation"
+  },
+  {
+    "abreviation": "idp=",
+    "contenu": "indépendant"
+  },
+  {
+    "abreviation": "drc=",
+    "contenu": "du répertoire courant"
+  },
+  {
+    "abreviation": "(rc=",
+    "contenu": "(du répertoire courant)"
+  },
+  {
+    "abreviation": "ddi=",
+    "contenu": "daily dose of internet"
+  },
+  {
+    "abreviation": "sié=",
+    "contenu": "s'installer"
+  },
+  {
+    "abreviation": "ssié=",
+    "contenu": "se réinstaller"
+  },
+  {
+    "abreviation": "un(=",
+    "contenu": "({{c1::un::un / une}})"
+  },
+  {
+    "abreviation": "une(=",
+    "contenu": "({{c1::une::un / une}})"
+  },
+  {
+    "abreviation": "pssr=",
+    "contenu": "processeur"
+  },
+  {
+    "abreviation": "php=",
+    "contenu": "PHP"
+  },
+  {
+    "abreviation": "xp=",
+    "contenu": "expression"
+  },
+  {
+    "abreviation": "(xp=",
+    "contenu": "(expression)"
+  },
+  {
+    "abreviation": "exp=",
+    "contenu": "expérience"
+  },
+  {
+    "abreviation": "denv=",
+    "contenu": "d'environnement"
+  },
+  {
+    "abreviation": "tgtg=",
+    "contenu": "too good to go"
+  },
+  {
+    "abreviation": "korra=",
+    "contenu": "The Legend of Korra"
+  },
+  {
+    "abreviation": "\"pv=",
+    "contenu": "(3 phrasal verbs)"
+  },
+  {
+    "abreviation": "&à&(=",
+    "contenu": "10 min de HIIT, 15 min d’étirements"
+  },
+  {
+    "abreviation": "b'=",
+    "contenu": "þ"
+  },
+  {
+    "abreviation": "&(&(=",
+    "contenu": "15 min de HIIT et 15 min d’étirements"
+  },
+  {
+    "abreviation": "<al=",
+    "contenu": "Automates et langages"
+  },
+  {
+    "abreviation": "<am=",
+    "contenu": "Architecture machine"
+  },
+  {
+    "abreviation": "b''=",
+    "contenu": "【key:⌫ code:51】þ"
+  },
+  {
+    "abreviation": "o--=",
+    "contenu": "【key:⌫ code:51】ō"
+  },
+  {
+    "abreviation": "(va=",
+    "contenu": "(variable de type)"
+  },
+  {
+    "abreviation": "c''=",
+    "contenu": "【key:⌫ code:51】ć"
+  },
+  {
+    "abreviation": "u--=",
+    "contenu": "【key:⌫ code:51】ū"
+  },
+  {
+    "abreviation": "mja=",
+    "contenu": "public static void main(String[] args)"
+  },
+  {
+    "abreviation": "les=",
+    "contenu": "l'ensemble"
+  },
+  {
+    "abreviation": "&(é=",
+    "contenu": "15 min d’étirements"
+  },
+  {
+    "abreviation": "trm=",
+    "contenu": "trainer à la maison"
+  },
+  {
+    "abreviation": "<pf=",
+    "contenu": "Programmation fonctionnelle"
+  },
+  {
+    "abreviation": "<pcoo=",
+    "contenu": "Programmation et conception orientée objet"
+  },
+  {
+    "abreviation": "ocam=",
+    "contenu": "OCaml"
+  },
+  {
+    "abreviation": "pml=",
+    "contenu": "Printf.printf"
+  },
+  {
+    "abreviation": "prbé=",
+    "contenu": "probabilité"
+  },
+  {
+    "abreviation": "prb=",
+    "contenu": "probable"
+  },
+  {
+    "abreviation": "(s=",
+    "contenu": "(séché)"
+  },
+  {
+    "abreviation": "pja=",
+    "contenu": "System.out.print"
+  },
+  {
+    "abreviation": "myn=",
+    "contenu": "mythologie nordique"
+  },
+  {
+    "abreviation": "y'=",
+    "contenu": "ý"
+  },
+  {
+    "abreviation": "y''=",
+    "contenu": "【key:⌫ code:51】ý"
+  },
+  {
+    "abreviation": "&àbs=",
+    "contenu": "10 min de boulier, 10 min de solfège"
+  },
+  {
+    "abreviation": "pfja=",
+    "contenu": "System.out.printf(\"\", );"
+  },
+  {
+    "abreviation": "exre=",
+    "contenu": "expression régulière"
+  },
+  {
+    "abreviation": "top=",
+    "contenu": "⊤"
+  },
+  {
+    "abreviation": "lfloor=",
+    "contenu": "⌊"
+  },
+  {
+    "abreviation": "rfloor=",
+    "contenu": "⌋"
+  },
+  {
+    "abreviation": "lceil=",
+    "contenu": "⌈"
+  },
+  {
+    "abreviation": "rceil=",
+    "contenu": "⌉"
+  },
+  {
+    "abreviation": "dél=",
+    "contenu": "d'élément"
+  },
+  {
+    "abreviation": "alm=",
+    "contenu": "à la maison"
+  },
+  {
+    "abreviation": "jua=",
+    "contenu": "java.util.Arrays"
+  },
+  {
+    "abreviation": "kg=",
+    "contenu": "kilogramme"
+  },
+  {
+    "abreviation": "tw=",
+    "contenu": "Twilight"
+  },
+  {
+    "abreviation": "thi=",
+    "contenu": "théorie"
+  },
+  {
+    "abreviation": "sp=",
+    "contenu": "——————————————————————【key:↩ code:36】"
+  },
+  {
+    "abreviation": "dia=",
+    "contenu": "dictionnaire"
+  },
+  {
+    "abreviation": "rst=",
+    "contenu": "(résultat du) test :"
+  },
+  {
+    "abreviation": "ffù=",
+    "contenu": "φ"
+  },
+  {
+    "abreviation": "<cp=",
+    "contenu": "Compilation"
+  },
+  {
+    "abreviation": "<p&i=",
+    "contenu": "Paradigmes et interprétation"
+  },
+  {
+    "abreviation": "<msi=",
+    "contenu": "Méthodes de simulation informatique"
+  },
+  {
+    "abreviation": "asr=",
+    "contenu": "assembleur"
+  },
+  {
+    "abreviation": "cpp=",
+    "contenu": "compile"
+  },
+  {
+    "abreviation": "cppt=",
+    "contenu": "compilation"
+  },
+  {
+    "abreviation": "as=",
+    "contenu": "assemble"
+  },
+  {
+    "abreviation": "(p=",
+    "contenu": "(personnage)"
+  },
+  {
+    "abreviation": "adr=",
+    "contenu": "adresse"
+  },
+  {
+    "abreviation": "qt=",
+    "contenu": "quantité"
+  },
+  {
+    "abreviation": "fo=",
+    "contenu": "force"
+  },
+  {
+    "abreviation": "vaé=",
+    "contenu": "Valérian et Laureline"
+  },
+  {
+    "abreviation": "écé=",
+    "contenu": "électricité"
+  },
+  {
+    "abreviation": "dism=",
+    "contenu": "Disenchantment"
+  },
+  {
+    "abreviation": "(ou=",
+    "contenu": "(ouverture)"
+  },
+  {
+    "abreviation": "e-=",
+    "contenu": "ě"
+  },
+  {
+    "abreviation": "n'=",
+    "contenu": "ń"
+  },
+  {
+    "abreviation": "tho=",
+    "contenu": "Thorgal"
+  },
+  {
+    "abreviation": "vs-=",
+    "contenu": "←[vs]→"
+  },
+  {
+    "abreviation": "lrdt=",
+    "contenu": "(le résultat du test)"
+  },
+  {
+    "abreviation": "res=",
+    "contenu": "result"
+  },
+  {
+    "abreviation": "ccc=",
+    "contenu": "#include <stdio.h>\n#include <stdlib.h>\n\nint\tmain(int argc, char *argv[])\n{\n\treturn (0);\n}"
+  },
+  {
+    "abreviation": "apa:=",
+    "contenu": ":∈"
+  },
+  {
+    "abreviation": "lfq=",
+    "contenu": "l'informatique"
+  },
+  {
+    "abreviation": "n''=",
+    "contenu": "【key:⌫ code:51】ń"
+  },
+  {
+    "abreviation": "(u=",
+    "contenu": "({{c1::un::un / une}})"
+  },
+  {
+    "abreviation": "(uu=",
+    "contenu": "({{c1::une::un / une}})"
+  },
+  {
+    "abreviation": "i=",
+    "contenu": "<img>【clipboard】</img>"
+  },
+  {
+    "abreviation": "red=",
+    "contenu": "<span style=\"color:red;\"></span>"
+  },
+  {
+    "abreviation": "e--=",
+    "contenu": "【key:⌫ code:51】ě"
+  },
+  {
+    "abreviation": ")pc=",
+    "contenu": "(précis)"
+  },
+  {
+    "abreviation": "ssp=",
+    "contenu": "【key:⌫ code:51】<sup></sup>【key:← code:123 count:6】"
+  },
+  {
+    "abreviation": "ssb=",
+    "contenu": "【key:⌫ code:51】<sub></sub>【key:← code:123 count:6】"
+  },
+  {
+    "abreviation": "idf=",
+    "contenu": "identifi"
+  },
+  {
+    "abreviation": "roic=",
+    "contenu": "répertoire courant"
+  },
+  {
+    "abreviation": "-@=",
+    "contenu": "-@@-【key:← code:123 count:2】"
+  },
+  {
+    "abreviation": "bo=",
+    "contenu": "<b></b>【key:← code:123 count:4】"
+  },
+  {
+    "abreviation": "i''=",
+    "contenu": "【key:⌫ code:51】í"
+  },
+  {
+    "abreviation": "ref=",
+    "contenu": "référence"
+  },
+  {
+    "abreviation": "abs=",
+    "contenu": "abscisse"
+  },
+  {
+    "abreviation": "labs=",
+    "contenu": "l'abscisse"
+  },
+  {
+    "abreviation": "orn=",
+    "contenu": "ordonnée"
+  },
+  {
+    "abreviation": "l'orn=",
+    "contenu": "l'ordonnée"
+  },
+  {
+    "abreviation": "l'oeu=",
+    "contenu": "l'ordinateur"
+  },
+  {
+    "abreviation": "l'ueu=",
+    "contenu": "l'utilisateur"
+  },
+  {
+    "abreviation": "u''=",
+    "contenu": "【key:⌫ code:51】ú"
+  },
+  {
+    "abreviation": "xh=",
+    "contenu": "≈ 【time:short 】【key:← code:123 count:2】【key:⌫ code:51】h【key:→ code:124 count:2】"
+  },
+  {
+    "abreviation": "-xh=",
+    "contenu": "→ ≈ 【time:short 】【key:← code:123 count:2】【key:⌫ code:51】h【key:→ code:124 count:2】"
+  },
+  {
+    "abreviation": "lin=",
+    "contenu": "Linux"
+  },
+  {
+    "abreviation": "an=",
+    "contenu": "anglais"
+  },
+  {
+    "abreviation": "-->=",
+    "contenu": "→"
+  },
+  {
+    "abreviation": "lorn=",
+    "contenu": "l'ordonnée"
+  },
+  {
+    "abreviation": "l'abs=",
+    "contenu": "l'abscisse"
+  },
+  {
+    "abreviation": "hg=",
+    "contenu": "git@github.com:raton-codeur/.git【key:← code:123 count:4】"
+  },
+  {
+    "abreviation": "(fl=",
+    "contenu": "(fr et latin)"
+  },
+  {
+    "abreviation": "bgtt=",
+    "contenu": "The Big Bang Theory"
+  },
+  {
+    "abreviation": "(fa=",
+    "contenu": "(fr et anglais)"
+  },
+  {
+    "abreviation": "(fe=",
+    "contenu": "(français et anglais)"
+  },
+  {
+    "abreviation": "dueu=",
+    "contenu": "d'utilisateur"
+  },
+  {
+    "abreviation": "h^=",
+    "contenu": "HEAD^"
+  },
+  {
+    "abreviation": "wb=",
+    "contenu": "900212181【key:⇥ code:48】27071999"
+  },
+  {
+    "abreviation": "(ntm=",
+    "contenu": "(notamment)"
+  },
+  {
+    "abreviation": "mail42=",
+    "contenu": "qhauuy@student.42mulhouse.fr"
+  },
+  {
+    "abreviation": "postfs=",
+    "contenu": "ASAN_OPTIONS=detect_leaks=1"
+  },
+  {
+    "abreviation": "dr&=",
+    "contenu": "deck:drapeaux rated:1"
+  },
+  {
+    "abreviation": "&àh=",
+    "contenu": "10 min de HIIT"
+  },
+  {
+    "abreviation": "o''=",
+    "contenu": "【key:⌫ code:51】ó"
+  },
+  {
+    "abreviation": "O'=",
+    "contenu": "Ó"
+  },
+  {
+    "abreviation": "O''=",
+    "contenu": "【key:⌫ code:51】Ó"
+  },
+  {
+    "abreviation": "E'=",
+    "contenu": "É"
+  },
+  {
+    "abreviation": "E''=",
+    "contenu": "【key:⌫ code:51】É"
+  },
+  {
+    "abreviation": "tch'=",
+    "contenu": "télécharger mp4"
+  },
+  {
+    "abreviation": "msl=",
+    "contenu": "mails, slack"
+  },
+  {
+    "abreviation": "alp=",
+    "contenu": "à la patinoire"
+  },
+  {
+    "abreviation": "a''=",
+    "contenu": "【key:⌫ code:51】á"
+  },
+  {
+    "abreviation": "nibs=",
+    "contenu": "niveaux de beat saber"
+  },
+  {
+    "abreviation": "b,s=",
+    "contenu": "boulier, solfège"
+  },
+  {
+    "abreviation": "alat=",
+    "contenu": "[$$]\n\n[/$$]"
+  },
+  {
+    "abreviation": "ù=",
+    "contenu": "【key:⌫ code:51】="
+  },
+  {
+    "abreviation": "jt=",
+    "contenu": "JT d'hier soir"
+  },
+  {
+    "abreviation": "éhm=",
+    "contenu": "échauffement"
+  },
+  {
+    "abreviation": "b,s,p=",
+    "contenu": "boulier, solfège, piano"
+  },
+  {
+    "abreviation": "tdl=",
+    "contenu": "to-do list"
+  },
+  {
+    "abreviation": "tt=",
+    "contenu": "trottinette"
+  },
+  {
+    "abreviation": "dst=",
+    "contenu": "don't starve together"
+  },
+  {
+    "abreviation": "got=",
+    "contenu": "Game of Thrones"
+  },
+  {
+    "abreviation": "(af=",
+    "contenu": "(anglais et fr)"
+  },
+  {
+    "abreviation": "&ré=",
+    "contenu": "1r@tonCodeur"
+  },
+  {
+    "abreviation": "bs=",
+    "contenu": "beat saber"
+  },
+  {
+    "abreviation": "pl=",
+    "contenu": "playlist"
+  },
+  {
+    "abreviation": "qqm=",
+    "contenu": "quelques minutes"
+  },
+  {
+    "abreviation": "cdp=",
+    "contenu": "casa de papel"
+  },
+  {
+    "abreviation": "bj=",
+    "contenu": "blackjack"
+  },
+  {
+    "abreviation": "dh=",
+    "contenu": "doctor house"
+  },
+  {
+    "abreviation": "nmi=",
+    "contenu": "nouveaux mots d'italien"
+  },
+  {
+    "abreviation": "cqh=",
+    "contenu": "Cordialement,\nQuentin Hauuy"
+  },
+  {
+    "abreviation": "hhg=",
+    "contenu": "https://github.com/raton-codeur/.git【key:← code:123 count:4】"
+  },
+  {
+    "abreviation": "blat=",
+    "contenu": "\\bullet\\ "
+  },
+  {
+    "abreviation": ":l=",
+    "contenu": "\\\\【key:↩ code:36】"
+  },
+  {
+    "abreviation": "tm=",
+    "contenu": "tag:marked"
+  },
+  {
+    "abreviation": "dy=",
+    "contenu": "dynamique"
+  },
+  {
+    "abreviation": "qqr=",
+    "contenu": "quelques révisions"
+  },
+  {
+    "abreviation": "moc=",
+    "contenu": "mot-clé"
+  },
+  {
+    "abreviation": "ate=",
+    "contenu": "--\naText\n\n\n"
+  },
+  {
+    "abreviation": "vfv=",
+    "contenu": "{{c1::v::v / f}}"
+  },
+  {
+    "abreviation": "vff=",
+    "contenu": "{{c1::f::v / f}}"
+  },
+  {
+    "abreviation": "sk=",
+    "contenu": "sudoku"
+  },
+  {
+    "abreviation": "msld=",
+    "contenu": "mails, slack, dictée"
+  },
+  {
+    "abreviation": "(l=",
+    "contenu": "(latin)"
+  },
+  {
+    "abreviation": "'é=",
+    "contenu": "transcendence"
+  },
+  {
+    "abreviation": "rdd=",
+    "contenu": "routine de développement"
+  },
+  {
+    "abreviation": "hl=",
+    "contenu": "hogwarts legacy"
+  },
+  {
+    "abreviation": "nc=",
+    "contenu": "nom complet"
+  },
+  {
+    "abreviation": "msd=",
+    "contenu": "mails, slack, dictée"
+  },
+  {
+    "abreviation": "-r=",
+    "contenu": "--\naText\n\n\t"
+  },
+  {
+    "abreviation": "hs=",
+    "contenu": "heartstopper"
+  },
+  {
+    "abreviation": "ys=",
+    "contenu": "young sheldon"
+  },
+  {
+    "abreviation": "-\"=",
+    "contenu": "↕︎"
+  },
+  {
+    "abreviation": "plm=",
+    "contenu": "please like me"
+  },
+  {
+    "abreviation": "tv=",
+    "contenu": "télévision"
+  },
+  {
+    "abreviation": "(ps=",
+    "contenu": "(personnages)"
+  },
+  {
+    "abreviation": "&(h=",
+    "contenu": "15 min de HIIT"
+  },
+  {
+    "abreviation": "math=",
+    "contenu": "mathématique"
+  },
+  {
+    "abreviation": "cout=",
+    "contenu": "std::cout <<  << std::endl;"
+  },
+  {
+    "abreviation": "ls=",
+    "contenu": "les simpsons"
+  },
+  {
+    "abreviation": "mcf=",
+    "contenu": "mcfly et carlito"
+  },
+  {
+    "abreviation": "oeo=",
+    "contenu": "on éteint l'ordi"
+  },
+  {
+    "abreviation": "éh=",
+    "contenu": "échecs"
+  },
+  {
+    "abreviation": "p=",
+    "contenu": "//\n\n//"
+  },
+  {
+    "abreviation": "qh=",
+    "contenu": "Quentin Hauuy"
+  },
+  {
+    "abreviation": "sl=",
+    "contenu": "stacklands"
+  },
+  {
+    "abreviation": "phi=",
+    "contenu": "philosophie"
+  },
+  {
+    "abreviation": "poo=",
+    "contenu": "programmation orientée objet"
+  },
+  {
+    "abreviation": "pnt=",
+    "contenu": "prononciation"
+  },
+  {
+    "abreviation": "dd=",
+    "contenu": "disque dur"
+  },
+  {
+    "abreviation": "be=",
+    "contenu": "Blue Exorcist"
+  },
+  {
+    "abreviation": "(m=",
+    "contenu": "(musique)"
+  },
+  {
+    "abreviation": "(tp=",
+    "contenu": "(titre et peintre)"
+  },
+  {
+    "abreviation": "tdr=",
+    "contenu": "table de rappel"
+  },
+  {
+    "abreviation": "hlh=",
+    "contenu": "https://localhost"
+  },
+  {
+    "abreviation": "d'env=",
+    "contenu": "d'environnement"
+  },
+  {
+    "abreviation": "wp=",
+    "contenu": "wordpress"
+  },
+  {
+    "abreviation": "càs=",
+    "contenu": "cuillère à soupe"
+  },
+  {
+    "abreviation": "càc=",
+    "contenu": "cuillère à café"
+  },
+  {
+    "abreviation": "clk=",
+    "contenu": "compter les kcal"
+  },
+  {
+    "abreviation": "l'ost=",
+    "contenu": "l'organisation"
+  },
+  {
+    "abreviation": "rso=",
+    "contenu": "réseaux sociaux"
+  },
+  {
+    "abreviation": "fla=",
+    "contenu": "flocons d'avoine"
+  },
+  {
+    "abreviation": "grc=",
+    "contenu": "graines de chia"
+  },
+  {
+    "abreviation": "cré=",
+    "contenu": "carottes râpées"
+  },
+  {
+    "abreviation": "pk=",
+    "contenu": "pourquoi"
+  },
+  {
+    "abreviation": "uou=",
+    "contenu": "un ou une"
+  },
+  {
+    "abreviation": "oj:=",
+    "contenu": "objectifs :\njournée :"
+  },
+  {
+    "abreviation": "bdc=",
+    "contenu": "beurre de cacahuète"
+  },
+  {
+    "abreviation": "ndc=",
+    "contenu": "noix de cajou"
+  },
+  {
+    "abreviation": "tr=",
+    "contenu": "traîner"
+  },
+  {
+    "abreviation": "ddp=",
+    "contenu": "30 g de protéines en poudre"
+  },
+  {
+    "abreviation": "ho=",
+    "contenu": "quentinhauuy@hotmail.com"
+  },
+  {
+    "abreviation": "hdo=",
+    "contenu": "huile d'olive"
+  },
+  {
+    "abreviation": "blc=",
+    "contenu": "bats les couilles"
+  },
+  {
+    "abreviation": "BH=",
+    "contenu": "black hole"
+  },
+  {
+    "abreviation": "mof=",
+    "contenu": "mots fléchés"
+  },
+  {
+    "abreviation": "rdc=",
+    "contenu": "rentrer des cartes"
+  },
+  {
+    "abreviation": "mdc=",
+    "contenu": "modifier des cartes"
+  },
+  {
+    "abreviation": ":=",
+    "contenu": "}}"
+  },
+  {
+    "abreviation": "v:=",
+    "contenu": "::v}}"
+  },
+  {
+    "abreviation": "&=",
+    "contenu": "{{c1::"
+  },
+  {
+    "abreviation": "::=",
+    "contenu": "::}}【key:← code:123 count:2】"
+  },
+  {
+    "abreviation": "s:=",
+    "contenu": "::s}}"
+  },
+  {
+    "abreviation": "az=",
+    "contenu": "::adj}}"
+  },
+  {
+    "abreviation": "u:=",
+    "contenu": "::unité}}"
+  },
+  {
+    "abreviation": "qd:=",
+    "contenu": "::quand ?}}"
+  },
+  {
+    "abreviation": "cb:=",
+    "contenu": "::combien ?}}"
+  },
+  {
+    "abreviation": "nb:=",
+    "contenu": "::nb}}"
+  },
+  {
+    "abreviation": "où:=",
+    "contenu": "::où ?}}"
+  },
+  {
+    "abreviation": "ex:=",
+    "contenu": "::exemple}}"
+  },
+  {
+    "abreviation": "adv:=",
+    "contenu": "::adv}}"
+  },
+  {
+    "abreviation": "qq:=",
+    "contenu": "::qui ?}}"
+  },
+  {
+    "abreviation": "ppt:=",
+    "contenu": "::propriété}}"
+  },
+  {
+    "abreviation": "abr:=",
+    "contenu": "::abréviation}}"
+  },
+  {
+    "abreviation": "a:=",
+    "contenu": "::année}}"
+  },
+  {
+    "abreviation": "vx:=",
+    "contenu": "::≈v}}"
+  },
+  {
+    "abreviation": "sy:=",
+    "contenu": "::synonyme}}"
+  },
+  {
+    "abreviation": "lg:=",
+    "contenu": "::langue}}"
+  },
+  {
+    "abreviation": "cm:=",
+    "contenu": "::comment ?}}"
+  },
+  {
+    "abreviation": "pp:=",
+    "contenu": "::pp}}"
+  },
+  {
+    "abreviation": "qd-:=",
+    "contenu": "【key:⌫ code:51】::quand ? →}}"
+  },
+  {
+    "abreviation": "cb-:=",
+    "contenu": "【key:⌫ code:51】::combien ? →}}"
+  },
+  {
+    "abreviation": "où-:=",
+    "contenu": "【key:⌫ code:51】::où ? →}}"
+  },
+  {
+    "abreviation": "qq-:=",
+    "contenu": "【key:⌫ code:51】::qui ? →}}"
+  },
+  {
+    "abreviation": "cm-:=",
+    "contenu": "【key:⌫ code:51】::comment ? →}}"
+  },
+  {
+    "abreviation": "-:=",
+    "contenu": " →}}"
+  },
+  {
+    "abreviation": "q:=",
+    "contenu": "::quoi ?}}"
+  },
+  {
+    "abreviation": "q-:=",
+    "contenu": "【key:⌫ code:51】::quoi ? →}}"
+  },
+  {
+    "abreviation": "ord:=",
+    "contenu": "::ordinal}}"
+  },
+  {
+    "abreviation": "st:=",
+    "contenu": "::st}}"
+  },
+  {
+    "abreviation": "pcc:=",
+    "contenu": "::précision}}"
+  },
+  {
+    "abreviation": "pc:=",
+    "contenu": "::précis}}"
+  },
+  {
+    "abreviation": "at:=",
+    "contenu": "::attention}}"
+  },
+  {
+    "abreviation": "ntm-:=",
+    "contenu": "【key:⌫ code:51】::notamment →}}"
+  },
+  {
+    "abreviation": "ntm:=",
+    "contenu": "::notamment}}"
+  },
+  {
+    "abreviation": "g:=",
+    "contenu": "::général}}"
+  },
+  {
+    "abreviation": "g-:=",
+    "contenu": "【key:⌫ code:51】::général →}}"
+  },
+  {
+    "abreviation": "ml:=",
+    "contenu": "::molécule}}"
+  },
+  {
+    "abreviation": "pc-:=",
+    "contenu": "【key:⌫ code:51】::précis →}}"
+  },
+  {
+    "abreviation": "ss:=",
+    "contenu": "::simple}}"
+  },
+  {
+    "abreviation": "ss-:=",
+    "contenu": "【key:⌫ code:51】::simple →}}"
+  },
+  {
+    "abreviation": "cd:=",
+    "contenu": "::condition}}"
+  },
+  {
+    "abreviation": "cd-:=",
+    "contenu": "【key:⌫ code:51】::condition →}}"
+  },
+  {
+    "abreviation": "at-:=",
+    "contenu": "【key:⌫ code:51】::attention →}}"
+  },
+  {
+    "abreviation": "l:=",
+    "contenu": "::lettre}}"
+  },
+  {
+    "abreviation": "ez:=",
+    "contenu": "::enzyme}}"
+  },
+  {
+    "abreviation": "sbb:=",
+    "contenu": "::substrat·s}}"
+  },
+  {
+    "abreviation": "prd:=",
+    "contenu": "::produit·s}}"
+  },
+  {
+    "abreviation": "abr=",
+    "contenu": "abréviation"
+  },
+  {
+    "abreviation": "st-:=",
+    "contenu": "【key:⌫ code:51】::signification →}}"
+  },
+  {
+    "abreviation": "ab-:=",
+    "contenu": "【key:⌫ code:51】abréviation →}}"
+  },
+  {
+    "abreviation": "réa:=",
+    "contenu": "::réactif·s}}"
+  },
+  {
+    "abreviation": "vv:=",
+    "contenu": "::voie}}"
+  },
+  {
+    "abreviation": "vv-:=",
+    "contenu": "【key:⌫ code:51】::voie →}}"
+  },
+  {
+    "abreviation": "vx-:=",
+    "contenu": "【key:⌫ code:51】::≈v →}}"
+  },
+  {
+    "abreviation": ":n=",
+    "contenu": "is:new"
+  },
+  {
+    "abreviation": "pà=",
+    "contenu": "prop:due=0"
+  },
+  {
+    "abreviation": "p&=",
+    "contenu": "prop:due=-1"
+  },
+  {
+    "abreviation": "p&&=",
+    "contenu": "prop:due=1"
+  },
+  {
+    "abreviation": "$=",
+    "contenu": "【key:⌫ code:51 count:6】"
+  },
+  {
+    "abreviation": "aut:=",
+    "contenu": "::auteur}}"
+  },
+  {
+    "abreviation": "est:=",
+    "contenu": "::est / n'est pas}}"
+  },
+  {
+    "abreviation": "an:=",
+    "contenu": "::année de naissance}}"
+  },
+  {
+    "abreviation": "am:=",
+    "contenu": "::année de mort}}"
+  },
+  {
+    "abreviation": "na:=",
+    "contenu": "::nationalité}}"
+  },
+  {
+    "abreviation": "pls:=",
+    "contenu": "::pls}}"
+  },
+  {
+    "abreviation": "sb:=",
+    "contenu": "::symbole}}"
+  },
+  {
+    "abreviation": "fr:=",
+    "contenu": "::fr}}"
+  },
+  {
+    "abreviation": "en:=",
+    "contenu": "::anglais}}"
+  },
+  {
+    "abreviation": "azz=",
+    "contenu": "::≈adj}}"
+  },
+  {
+    "abreviation": "eng:=",
+    "contenu": "::anglicisme}}"
+  },
+  {
+    "abreviation": "n:=",
+    "contenu": "::nom}}"
+  },
+  {
+    "abreviation": "rac:=",
+    "contenu": "::raccourci}}"
+  },
+  {
+    "abreviation": "x:=",
+    "contenu": "::extra}}"
+  },
+  {
+    "abreviation": ":p=",
+    "contenu": "prop:due:"
+  },
+  {
+    "abreviation": "env:=",
+    "contenu": "::environ}}"
+  },
+  {
+    "abreviation": "pcm:=",
+    "contenu": "::précisément}}"
+  },
+  {
+    "abreviation": "fb:=",
+    "contenu": "::formule brute}}"
+  },
+  {
+    "abreviation": "vm:=",
+    "contenu": "::voie métabolique}}"
+  },
+  {
+    "abreviation": "mé:=",
+    "contenu": "::métier}}"
+  },
+  {
+    "abreviation": "eh:=",
+    "contenu": "::exhaustif}}"
+  },
+  {
+    "abreviation": "coo-:=",
+    "contenu": "【key:⌫ code:51】::coordonnées →}}"
+  },
+  {
+    "abreviation": "la:=",
+    "contenu": "::latin}}"
+  },
+  {
+    "abreviation": "loa:=",
+    "contenu": "::locution latine}}"
+  },
+  {
+    "abreviation": "qtt:=",
+    "contenu": "::quantification}}"
+  },
+  {
+    "abreviation": "qtts:=",
+    "contenu": "::quantifications}}"
+  },
+  {
+    "abreviation": "es:=",
+    "contenu": "::ensemble}}"
+  },
+  {
+    "abreviation": "voc:=",
+    "contenu": "::vocabulaire}}"
+  },
+  {
+    "abreviation": "sf:=",
+    "contenu": "::suffisant}}"
+  },
+  {
+    "abreviation": "pma=",
+    "contenu": "\\begin{pmatrix} \\\\ \\end{pmatrix}"
+  },
+  {
+    "abreviation": "ntt:=",
+    "contenu": "::notation}}"
+  },
+  {
+    "abreviation": "cvt:=",
+    "contenu": "::convention}}"
+  },
+  {
+    "abreviation": "nn:=",
+    "contenu": "::autre nom}}"
+  },
+  {
+    "abreviation": "dt:=",
+    "contenu": "::définition}}"
+  },
+  {
+    "abreviation": "eo:=",
+    "contenu": "::et / ou}}"
+  },
+  {
+    "abreviation": "mnp=",
+    "contenu": "\\mathbf{M}_{n,p}"
+  },
+  {
+    "abreviation": "mnpk=",
+    "contenu": "\\mathbf{M}_{n,p}(\\mathbb{K})"
+  },
+  {
+    "abreviation": "enc:=",
+    "contenu": "::encadrement}}"
+  },
+  {
+    "abreviation": "pce:=",
+    "contenu": "::pr\\acute{e}cis}}"
+  },
+  {
+    "abreviation": "=:=",
+    "contenu": "::⟸ / ⟹ / ⟺}}"
+  },
+  {
+    "abreviation": "cp:=",
+    "contenu": "::comparaison}}"
+  },
+  {
+    "abreviation": "py:=",
+    "contenu": "::pays}}"
+  },
+  {
+    "abreviation": "ég:=",
+    "contenu": "::égalité}}"
+  },
+  {
+    "abreviation": "pn:=",
+    "contenu": "::pn}}"
+  },
+  {
+    "abreviation": "éq:=",
+    "contenu": "::équation}}"
+  },
+  {
+    "abreviation": "eq:=",
+    "contenu": "::\\acute{e}quation}}"
+  },
+  {
+    "abreviation": "tq:=",
+    "contenu": "::tel que}}"
+  },
+  {
+    "abreviation": "b)=",
+    "contenu": "\\bullet \\  "
+  },
+  {
+    "abreviation": "{}=",
+    "contenu": "\\{  \\}"
+  },
+  {
+    "abreviation": "u&p=",
+    "contenu": "u_1,...,u_p"
+  },
+  {
+    "abreviation": "u&n=",
+    "contenu": "u_1,...,u_n"
+  },
+  {
+    "abreviation": "-p:=",
+    "contenu": ":\n\n\n/{{c1::\n\n}}/"
+  },
+  {
+    "abreviation": "ep:=",
+    "contenu": "::entreprise}}"
+  },
+  {
+    "abreviation": "lga:=",
+    "contenu": "::langage}}"
+  },
+  {
+    "abreviation": "e&n=",
+    "contenu": "e_1,...,e_n"
+  },
+  {
+    "abreviation": "vb(=",
+    "contenu": "v_{ \\mathbf{B} }("
+  },
+  {
+    "abreviation": "v&p=",
+    "contenu": "v_1,...,v_p"
+  },
+  {
+    "abreviation": "lkef=",
+    "contenu": "\\mathbf{L}_{\\mathbb{K} }(E,F)"
+  },
+  {
+    "abreviation": "x&n=",
+    "contenu": "x_1,...,x_n"
+  },
+  {
+    "abreviation": "rs:=",
+    "contenu": "::résultat}}"
+  },
+  {
+    "abreviation": "fn:=",
+    "contenu": "::fonction}}"
+  },
+  {
+    "abreviation": "lk=",
+    "contenu": "\\mathbf{L}_{\\mathbb{K} }("
+  },
+  {
+    "abreviation": "gr:=",
+    "contenu": "::grandeur}}"
+  },
+  {
+    "abreviation": "ct:=",
+    "contenu": "::combinaison de touches}}"
+  },
+  {
+    "abreviation": "to:=",
+    "contenu": "::touche}}"
+  },
+  {
+    "abreviation": "sta:=",
+    "contenu": "::st - anglais}}"
+  },
+  {
+    "abreviation": "pé:=",
+    "contenu": "::procédé}}"
+  },
+  {
+    "abreviation": "va:=",
+    "contenu": "::valeur}}"
+  },
+  {
+    "abreviation": "qt:=",
+    "contenu": "::qt}}"
+  },
+  {
+    "abreviation": "lora=",
+    "contenu": "\\longrightarrow"
+  },
+  {
+    "abreviation": "t:=",
+    "contenu": "::t}}"
+  },
+  {
+    "abreviation": "isb=",
+    "contenu": "is:buried"
+  },
+  {
+    "abreviation": "mcalm=",
+    "contenu": "\\mathcal{M}"
+  },
+  {
+    "abreviation": "mcalb=",
+    "contenu": "\\mathcal{B}"
+  },
+  {
+    "abreviation": "b:=",
+    "contenu": "::balise}}"
+  },
+  {
+    "abreviation": "ba:=",
+    "contenu": "::Bayer}}"
+  },
+  {
+    "abreviation": "ét:=",
+    "contenu": "::étoile}}"
+  },
+  {
+    "abreviation": "xp:=",
+    "contenu": "::expression}}"
+  },
+  {
+    "abreviation": "vn:=",
+    "contenu": "::vrai nom}}"
+  },
+  {
+    "abreviation": "fr-:=",
+    "contenu": "【key:⌫ code:51】::français →}}"
+  },
+  {
+    "abreviation": "uk:=",
+    "contenu": "::UK}}"
+  },
+  {
+    "abreviation": "us:=",
+    "contenu": "::US}}"
+  },
+  {
+    "abreviation": "en-:=",
+    "contenu": "【key:⌫ code:51】::anglais →}}"
+  },
+  {
+    "abreviation": "él:=",
+    "contenu": "::élément}}"
+  },
+  {
+    "abreviation": "uh=",
+    "contenu": "{{c1::un::un / une}}"
+  },
+  {
+    "abreviation": "uuh=",
+    "contenu": "{{c1::une::un / une}}"
+  },
+  {
+    "abreviation": "fm:=",
+    "contenu": "::format}}"
+  },
+  {
+    "abreviation": "lé:=",
+    "contenu": "::langue - étymologie}}"
+  },
+  {
+    "abreviation": "gm:=",
+    "contenu": "::généralement}}"
+  },
+  {
+    "abreviation": "ét=",
+    "contenu": "étymologie"
+  },
+  {
+    "abreviation": "é=",
+    "contenu": "{{c2::"
+  },
+  {
+    "abreviation": "\"=",
+    "contenu": "{{c3::"
+  },
+  {
+    "abreviation": "'=",
+    "contenu": "{{c4::"
+  },
+  {
+    "abreviation": "prbm=",
+    "contenu": "probablement"
+  },
+  {
+    "abreviation": "tré=",
+    "contenu": "traîné"
+  },
+  {
+    "abreviation": "d'ueu=",
+    "contenu": "d'utilisateur"
+  },
+  {
+    "abreviation": "lo=",
+    "contenu": "http://localhost"
+  },
+  {
+    "abreviation": "ts=",
+    "contenu": "TypeScript"
+  },
+  {
+    "abreviation": "o:=",
+    "contenu": "objectifs :"
+  },
+  {
+    "abreviation": "twc=",
+    "contenu": "Tailwind CSS"
+  },
+  {
+    "abreviation": "pbw=",
+    "contenu": "The Perks of Being a Wallflower"
+  },
+  {
+    "abreviation": "ssa=",
+    "contenu": "secret santa"
+  },
+  {
+    "abreviation": "htf=",
+    "contenu": "<!DOCTYPE html>\n<html lang=\"fr\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <title></title>\n  <!-- <link rel=\"stylesheet\" href=\"styles.css\"> -->\n  <style>\n  </style>\n</head>\n<body>\n  <!-- <script src=\"script.js\" defer></script> -->\n  <script>\n  </script>\n</body>\n</html>\n"
+  },
+  {
+    "abreviation": "pm=",
+    "contenu": "paramètre"
+  },
+  {
+    "abreviation": "per=",
+    "contenu": "personnage"
+  },
+  {
+    "abreviation": "var=",
+    "contenu": "variable"
+  },
+  {
+    "abreviation": ",=",
+    "contenu": "【key:⌫ code:51】    "
+  },
+  {
+    "abreviation": "@:=",
+    "contenu": "Tu es mon prof de langue. Je vais t’envoyer une recherche en français ou dans une langue étrangère. Si je t’envoie une recherche en français et en langue étrangère, c’est une proposition que je te laisse corriger et enrichir.\nTa mission : m’expliquer clairement le terme étranger par rapport à ma langue maternelle (le français).\nPlus précisément :\n\nTu dois me dire si j’ai fait des fautes dans ma recherche.\nTu dois me donner la prononciation du terme étranger dans une zone copiable en API, entre barres obliques.\nSi le terme est en anglais, utilise de préférence WordReference, sinon une autre source en la citant.\nUne seule prononciation : /.../\nDifférence UK/US : /... (UK) / ... (US)/\nPlusieurs prononciations : un seul bloc /p1 / p2/ (une seule paire de barres au début/fin)\nSi c’est une autre langue : utilise une source fiable et cite-la.\nPas d’emoji dans la section prononciation.\nTu dois me donner la traduction en français et m’expliquer les nuances de façon précise.\nSi la traduction marche bien dans les deux sens, dis-le-moi.\nSinon, donne-moi tous les sens possibles et explique-moi les différences par rapport au français.\nMême chose si ma recherche part du français vers la langue étrangère.\nPar exemple, si le terme étranger se traduit par « a », « b » ou « c » en français selon le contexte, explique-moi les nuances, et donne-moi les traductions inverses de « a », « b », « c » en langue étrangère.\nSi d’autres mots dans la langue étrangère se traduisent aussi par « a », « b » ou « c » en français, explique-les-moi aussi et donne-moi la différence avec le terme recherché.\nEssaie de me donner des définitions simples, dans la langue étrangère, des mots étrangers cités, avec des exemples pertinents en langue étrangère + traduction française.\n\nNouvelle recherche :\nLangue étrangère : anglais\nRecherche en français :\nRecherche dans la langue étrangère : \n"
+  },
+  {
+    "abreviation": "@@:=",
+    "contenu": "Nouvelle recherche :\nLangue étrangère : anglais\nRecherche en français :\nRecherche dans la langue étrangère : \n"
+  },
+  {
+    "abreviation": "tradsrt=",
+    "contenu": "Je joins un fichier .srt en pièce jointe.\n\nTâche :\n- Lis le fichier SRT joint.\n- Traduis tous les dialogues de l’anglais vers le français.\n\nContraintes STRICTES (format SRT) :\n- Conserve exactement la structure SRT : mêmes numéros, mêmes timecodes, mêmes blocs, même ordre, mêmes lignes vides.\n- Ne modifie JAMAIS les timecodes.\n- Ne supprime, n’ajoute, ne fusionne aucun bloc : tu changes uniquement le texte des sous-titres.\n- Garde la ponctuation et les marqueurs de sous-titrage quand ils existent (ex : [Music], (laughs), etc.) en les conservant tels quels ou en les traduisant seulement si c’est clairement naturel en français, sans casser le format.\n\nQualité de traduction :\n- Français naturel, fluide, adapté à l’oral, registre cohérent (tutoiement/vouvoiement, humour, niveau de langue).\n- N’invente pas d’informations.\n- Garde les noms propres tels quels (ex : “New York” reste “New York”).\n- N’allonge pas inutilement : si tu peux faire aussi naturel en restant à peu près aussi court, fais-le, mais sans sacrifier le sens. (Si une réplique devient un peu longue, ce n’est pas grave.)\n\nSortie attendue :\n- Crée un nouveau fichier SRT traduit, nommé comme l’original mais avec l’extension `.fr.srt` (ex : `episode01.en.srt` → `episode01.fr.srt`).\n- Fournis-moi ce fichier en sortie (un fichier à télécharger), pas seulement le texte dans le chat.\n"
+  },
+  {
+    "abreviation": "lost=",
+    "contenu": "l'organisation"
+  },
+  {
+    "abreviation": "db=",
+    "contenu": "database"
+  },
+  {
+    "abreviation": "arg=",
+    "contenu": "argument"
+  },
+  {
+    "abreviation": "stp=",
+    "contenu": "s'il te plaît"
+  },
+  {
+    "abreviation": "svp=",
+    "contenu": "s'il vous plaît"
+  },
+  {
+    "abreviation": "cdnreact=",
+    "contenu": "<script crossorigin src=\"https://unpkg.com/react@18/umd/react.development.js\"></script>\n<script crossorigin src=\"https://unpkg.com/react-dom@18/umd/react-dom.development.js\"></script>"
+  },
+  {
+    "abreviation": "cdnbabel=",
+    "contenu": "‹script src=\"https://unpkg.com/@babel/standalone/babel.min.js\"></script>\n<script type=\"text/babel\"></script>\n"
+  },
+  {
+    "abreviation": "paa=",
+    "contenu": "patinage artistique"
+  },
+  {
+    "abreviation": "cné=",
+    "contenu": "className={}"
+  },
+  {
+    "abreviation": "cn&=",
+    "contenu": "className=\"\""
+  },
+  {
+    "abreviation": "&r@=",
+    "contenu": "1r@tonCodeur"
+  },
+  {
+    "abreviation": "coc=",
+    "contenu": "Cookie Clicker"
+  },
+  {
+    "abreviation": "see=",
+    "contenu": "simple, efficace, expliqué"
+  },
+  {
+    "abreviation": "p:=",
+    "contenu": "prononciation : "
+  },
+  {
+    "abreviation": "(pa=",
+    "contenu": "(personnage et acteur)"
+  },
+  {
+    "abreviation": "r:=",
+    "contenu": "résume : "
+  },
+  {
+    "abreviation": "<=>=",
+    "contenu": "⇔"
+  },
+  {
+    "abreviation": "cxq=",
+    "contenu": "c'est qu"
+  },
+  {
+    "abreviation": "pka=",
+    "contenu": "pKa"
+  },
+  {
+    "abreviation": "ce=",
+    "contenu": "cellule"
+  },
+  {
+    "abreviation": "@&=",
+    "contenu": "-\n\n@\n\n-\n"
+  },
+  {
+    "abreviation": "@é=",
+    "contenu": "--\n\n@\n\n@\n\n-\n"
+  },
+  {
+    "abreviation": "@\"=",
+    "contenu": "---\n\n@\n\n-\n"
+  },
+  {
+    "abreviation": "r&=",
+    "contenu": "-r\n\n@\n\n-\n"
+  },
+  {
+    "abreviation": "r\"=",
+    "contenu": "---r\n\n@\n\n-\n"
+  },
+  {
+    "abreviation": "im=",
+    "contenu": "<img>\n\n</img>"
+  },
+  {
+    "abreviation": "osf=",
+    "contenu": "on s'en fout"
+  },
+  {
+    "abreviation": "myf=",
+    "contenu": "myfitnesspal"
+  },
+  {
+    "abreviation": "bbc=",
+    "contenu": "barbecue"
+  }
+]

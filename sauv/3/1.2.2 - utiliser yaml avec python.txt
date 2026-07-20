@@ -1,0 +1,78 @@
+bibliothèque ruamel.yaml
+
+yaml = YAML()
+
+[
+with fichier.open() as f:
+    data = yaml.load(f)
+]
+	data s'utilise comme un dictionnaire
+		exemple :
+		[
+nom: mon_application
+version: 1.2
+		]
+		→
+		[
+data = {
+    "nom": "mon_application",
+    "version": 1.2
+}
+		]
+
+yaml.width
+	largeur de ligne souhaitée
+
+	c'est pas une coupure stricte...
+	c'est une indication ?
+
+yaml.indent
+	exemple : "yaml.indent(mapping=2, sequence=4, offset=2)"
+		mapping
+			indentation utilisée pour chaque niveau "dictionnaire"
+		sequence
+			indentation utilisée pour chaque niveau "liste"
+		offset
+			position du tiret dans les niveaux "liste"
+
+		on a forcément : offset < sequence
+
+écrire
+	[
+with open("config.yaml", "w", encoding="utf-8") as f:
+    yaml.dump(data, f)
+	]
+
+ruamel.yaml charge les valeurs dans des types Python enrichis
+	str, int, bool, None, float
+
+	message: Bonjour
+	→ str
+
+	si on importe : from ruamel.yaml.scalarstring import DoubleQuotedScalarString, SingleQuotedScalarString
+	et si on fait "yaml.preserve_quotes = True" lors du chargement
+		message: "Bonjour"
+		→ DoubleQuotedScalarString
+
+		message: 'Bonjour'
+		→ SingleQuotedScalarString
+
+		sinon : type str ?
+
+	[
+message: |
+	salut
+	toi
+	]
+	→ LiteralScalarString
+		ça s'appelle un "YAML literal block scalar"
+
+		en Python, ça donne : "salut\ntoi"
+
+	[
+message: >
+	salut
+	toi
+	]
+	→ FoldedScalarString
+		en Python, les "\n" sont remplacés par " " : "salut toi"

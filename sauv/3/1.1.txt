@@ -1,0 +1,21 @@
+types de raccourcis
+	mots
+		word: true
+		propagate_case: true
+
+	avec "ù"
+
+	divers
+		dù pour la date
+
+		hù pour l'heure
+
+input au format yml simplifié
+
+on détecte le type mot ou "ù" si le raccourci se termine par "ù" ou pas
+
+on peut faire du multiligne "|" ou "|-"
+
+le script transforme l'input
+→ "/Users/quentinhauuy/Library/Application Support/espanso/match/base.yml"
+

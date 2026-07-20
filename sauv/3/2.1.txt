@@ -1,0 +1,11 @@
+juste un input avec : [
+	trigger: replace
+]
+
+on rajoute toujours "ù" à la fin de tous les triggers
+
+pas de "word: true"
+
+propagate_case: true
+
+tous les multilignes "|" sont codés avec "|-"

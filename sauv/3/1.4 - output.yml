@@ -1,0 +1,57 @@
+matches:
+  - trigger: "rac"
+    replace: "raccourci"
+    word: true
+    propagate_case: true
+  - trigger: "racs"
+    replace: "raccourcis"
+    word: true
+    propagate_case: true
+  - trigger: "cx"
+    replace: "c'est"
+    word: true
+    propagate_case: true
+  - trigger: "esq"
+    replace: "est-ce que"
+    word: true
+    propagate_case: true
+  - trigger: "pn"
+    replace: "Python"
+    word: true
+    propagate_case: true
+  - trigger: "cpp"
+    replace: "C++"
+    word: true
+    propagate_case: true
+  - trigger: "pls"
+    replace: "plusieurs"
+    word: true
+    propagate_case: true
+  - trigger: "ram"
+    replace: "rapidement"
+    word: true
+    propagate_case: true
+  - trigger: "pg"
+    replace: "programme"
+    word: true
+    propagate_case: true
+  - trigger: "fom"
+    replace: "forcément"
+    word: true
+    propagate_case: true
+  - trigger: "ex"
+    replace: "exemple"
+    word: true
+    propagate_case: true
+  - trigger: "ds"
+    replace: "dans"
+    word: true
+    propagate_case: true
+  - trigger: "mm"
+    replace: "même"
+    word: true
+    propagate_case: true
+  - trigger: "av"
+    replace: "avec"
+    word: true
+    propagate_case: true

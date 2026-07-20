@@ -1,0 +1,44 @@
+matches:
+  - trigger: "dù"
+    replace: "{{output}}"
+    vars:
+      - name: output
+        type: shell
+        params:
+          cmd: "LC_TIME=fr_FR.UTF-8 date '+%A %-d %B %Y' | tr A-Z a-z"
+
+  - regex: "rac(?P<plural>s?)"
+    replace: "raccourci{{plural}}"
+    word: true
+    propagate_case: true
+
+  - trigger: "cx"
+    replace: "c'est"
+    word: true
+    propagate_case: true
+
+  - trigger: "esq"
+    replace: "est-ce que"
+    word: true
+    propagate_case: true
+
+  - trigger: "pn"
+    replace: "Python"
+    word: true
+
+  - trigger: "cpp"
+    replace: "C++"
+    word: true
+
+  - trigger: "pls"
+    replace: "plusieurs"
+    word: true
+    propagate_case: true
+
+  - trigger: "ramù"
+    replace: "rapidement"
+    propagate_case: true
+
+  - trigger: ";pg"
+    replace: "programme"
+    propagate_case: true
