@@ -1,14 +1,14 @@
 dossier espanso
 	/Users/quentinhauuy/Library/Application Support/espanso
 
-mettre les raccourcis simplifiés dans base.yml
-	"ù" implicite à la fin de tous les triggers
+quick setup
+	mettre les raccourcis simplifiés dans base.yml
 
-	propagate_case implicite
+	mettre les autres raccourcis "style espanso" dans manual_config.yml
 
-mettre les raccourcis dans la syntaxe espanso dans manual_config.yml
+	lancer le script avec make
 
-lancer le script avec make
+	tests dans test.txt possible
+		il est reset à chaque lancement
 
-tests dans test.txt possible
-	on peut supprimer test.txt
+voir plus dans le dossier "man"

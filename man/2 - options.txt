@@ -1,0 +1,61 @@
+esq:
+  - est-ce que
+  - left
+
+→
+
+trigger: esqù
+replace: "est-ce que"
+propagate_case: true
+left_word: true
+────────────────────────────
+esq: [est-ce que, left]
+
+→
+
+trigger: esqù
+replace: "est-ce que"
+propagate_case: true
+left_word: true
+────────────────────────────
+esq:
+  - est-ce que
+  - right
+
+→
+
+trigger: esqù
+replace: "est-ce que"
+propagate_case: true
+right_word: true
+────────────────────────────
+te:
+  - temps
+  - word
+
+→
+
+trigger: teù
+replace: "temps"
+propagate_case: true
+word: true
+────────────────────────────
+cmd:
+  - commande
+  - nosuffix
+
+→
+
+trigger: cmd
+replace: "commande"
+propagate_case: true
+────────────────────────────
+mac:
+  - macOS
+  - case
+
+→
+
+trigger: macù
+replace: "macOS"
+────────────────────────────

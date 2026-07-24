@@ -1,0 +1,19 @@
+test: |
+  première ligne
+  deuxième ligne
+  troisième ligne
+────────────────────────────
+test:
+  - |
+    première ligne
+    deuxième ligne
+    troisième ligne
+  - left
+────────────────────────────
+test:
+  - |-
+    première ligne
+    deuxième ligne
+    troisième ligne
+  - left
+  - case

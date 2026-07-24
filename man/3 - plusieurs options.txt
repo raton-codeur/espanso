@@ -1,0 +1,23 @@
+esq:
+  - est-ce que
+  - left
+  - case
+
+→
+
+trigger: esqù
+replace: "est-ce que"
+propagate_case: false
+left_word: true
+────────────────────────────
+te:
+  - temps
+  - word
+  - nosuffix
+
+→
+
+trigger: te
+replace: "temps"
+propagate_case: true
+word: true

@@ -1,0 +1,31 @@
+quote: "c'est un test"
+
+→
+
+trigger: "quoteù"
+replace: "c'est un test"
+propagate_case: true
+────────────────────────────
+quote: 'une "citation"'
+
+→
+
+trigger: "quoteù"
+replace: "une \"citation\""
+propagate_case: true
+────────────────────────────
+quote: 'c''est un test'
+
+→
+
+trigger: "quoteù"
+replace: "c'est un test"
+propagate_case: true
+────────────────────────────
+quote: "une \"citation\""
+
+→
+
+trigger: "quoteù"
+replace: "une \"citation\""
+propagate_case: true

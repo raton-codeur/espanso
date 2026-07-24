@@ -1,5 +1,6 @@
 all: pyproject.toml
-	uv run main.py
+	@uv run main.py
+	@> test.txt
 
 clean:
 	rm -rf .venv uv.lock pyproject.toml

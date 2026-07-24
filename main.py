@@ -3,13 +3,19 @@ from ruamel.yaml import YAML
 from ruamel.yaml.scalarstring import DoubleQuotedScalarString, LiteralScalarString
 import shutil
 
-INPUT_FILE = Path("base.yml")
+INPUT_FILE = Path("raccourcis.yml")
 OUTPUT_FILE = Path("/Users/quentinhauuy/Library/Application Support/espanso/match/base_output.yml")
-OTHER_FILE = Path("manual_config.yml")
-OTHER_FILE_DEST = Path("/Users/quentinhauuy/Library/Application Support/espanso/match/manual_config_output.yml")
+MANUAL_CONFIG_FILE = Path("manual_config.yml")
+MANUAL_CONFIG_DEST = Path("/Users/quentinhauuy/Library/Application Support/espanso/match/manual_config_output.yml")
+OPTIONS = {
+    "left",
+    "right",
+    "word",
+    "case",
+    "nosuffix"
+}
 
 yaml = YAML()
-yaml.width = 10_000
 yaml.indent(mapping=2, sequence=4, offset=2)
 
 with INPUT_FILE.open("r", encoding="utf-8") as f:
@@ -19,25 +25,77 @@ output = {
     "matches": []
 }
 
-for trigger, replace in shortcuts.items():
-    trigger = DoubleQuotedScalarString(f"{trigger}ù") # on ajoute les guillemets et le "ù" final pour les triggers
+for trigger, value in shortcuts.items():
+    left_word = False
+    right_word = False
+    word = False
+    propagate_case = True
+    suffix = "ù"
 
-    if not isinstance(replace, LiteralScalarString): # si la valeur n'est pas multiligne
-        replace = DoubleQuotedScalarString(str(replace)) # on ajoute les guillemets
+    if isinstance(value, str):
+        replace = value
 
-    matche = {
-        "trigger": trigger,
-        "replace": replace,
-        "propagate_case": True
+    elif isinstance(value, list):
+        if not value:
+            raise ValueError(f"{trigger}: liste vide")
+
+        replace = value[0]
+
+        if not isinstance(replace, str):
+            raise ValueError(f"{trigger}: le premier élément doit être une chaîne")
+
+        for option in value[1:]:
+
+            if option not in OPTIONS:
+                raise ValueError(
+                    f"{trigger}: option inconnue '{option}' "
+                    f"(options possibles : {', '.join(sorted(OPTIONS))})"
+                )
+
+            if option == "left":
+                left_word = True
+
+            elif option == "right":
+                right_word = True
+
+            elif option == "word":
+                word = True
+
+            elif option == "case":
+                propagate_case = False
+
+            elif option == "nosuffix":
+                suffix = ""
+
+    else:
+        raise ValueError(f"{trigger}: la valeur doit être une chaîne ou une liste")
+
+    match = {
+        "trigger": DoubleQuotedScalarString(trigger + suffix),
+        "replace": (
+            LiteralScalarString(replace)
+            if "\n" in replace
+            else DoubleQuotedScalarString(replace)
+        )
     }
-    output["matches"].append(matche)
+
+    if left_word:
+        match["left_word"] = True
+    if right_word:
+        match["right_word"] = True
+    if word:
+        match["word"] = True
+    if propagate_case:
+        match["propagate_case"] = True
+
+    output["matches"].append(match)
 
 with OUTPUT_FILE.open("w", encoding="utf-8") as f:
     yaml.dump(output, f)
 
 shutil.copy(
-    OTHER_FILE,
-    OTHER_FILE_DEST
+    MANUAL_CONFIG_FILE,
+    MANUAL_CONFIG_DEST
 )
 
-print(f"mis à jour avec succès ✅")
+print(f"config espanso chargée ✅")

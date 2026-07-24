@@ -1,0 +1,21 @@
+base
+	────────────────────────────
+	rac: raccourci
+
+	→
+
+	trigger: racù
+	replace: "raccourci"
+	propagate_case: true
+	────────────────────────────
+
+	options par défaut
+		suffixe "ù"
+
+		propagate_case: true
+
+on peut écrire un replace multiligne en commençant par | ou |-
+(voir les exemples)
+
+"" et '' possibles autour du trigger et du replace
+(voir les exemples)

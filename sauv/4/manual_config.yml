@@ -1,0 +1,36 @@
+matches:
+  - trigger: "dù"
+    replace: "{{output}}"
+    left_word: true
+    vars:
+      - name: output
+        type: shell
+        params:
+          cmd: "LC_TIME=fr_FR.UTF-8 date '+%A %-d %B %Y' | tr A-Z a-z"
+
+  - trigger: "hù"
+    replace: "{{time}}"
+    left_word: true
+    vars:
+      - name: time
+        type: date
+        params:
+          format: "%H:%M:%S"
+
+  - trigger: "esqù"
+    replace: "est-ce que"
+    propagate_case: true
+    left_word: true
+
+  - trigger: "teù"
+    replace: "temps"
+    propagate_case: true
+    left_word: true
+
+  - trigger: "élù"
+    replace: "élément"
+    propagate_case: true
+    left_word: true
+
+  - trigger: "Tù"
+    replace: "température"
