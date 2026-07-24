@@ -16,3 +16,48 @@ matches:
         type: date
         params:
           format: "%H:%M:%S"
+
+  - trigger: "flecheù"
+    form: |
+      [[choix]]
+    form_fields:
+      choix:
+        type: choice
+        values:
+          - →
+          - ←
+          - ↓
+          - ↑
+          - ↔︎
+          - ↕︎
+          - ⟹
+          - ⟸
+          - ⟺
+          - ⇔
+          - ⇄
+          - ⇌
+          - ⇥
+          - ↵
+          - ⇧
+
+  - trigger: "mathù"
+    form: |
+      [[choix]]
+    form_fields:
+      choix:
+        type: choice
+        values:
+          - ∈
+          - ∉
+          - ∀
+          - ∃
+          - ∧
+          - ∨
+          - ⊂
+          - ⊄
+          - ∪
+          - ⊆
+          - ∘
+          - ℏ
+          - ∫
+          - ∂

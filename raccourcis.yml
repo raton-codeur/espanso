@@ -1,44 +1,220 @@
-rac: raccourci
-cx: c'est
-pn: Python
-cpp: C++
-pls: plusieurs
-ram: rapidement
-pg: programme
-fom: forcément
-ex: exemple
-ds: dans
-mm: même
-av: avec
+# caractères spéciaux
+";": ·
 -: →
+non-: ↛
+<->: ↔︎
 ): •
-dia: dictionnaire
 sp: ────────────────────────────
-car: caractère
-qd: quand
-dv: devant
-pb: problème
-heum: heureusement
-ntm: notamment
-bc: beaucoup
-var: variable
-pd: pendant
-dvpm: développement
-cta: contraire
-ctam: contrairement
-cc: comme
-mtn: maintenant
-difm: différemment
-syy: synonyme
-qqc: quelque chose
-qqn: quelqu'un
-qesq: qu'est-ce qu
-rn: réaction
-ee: encore
-vss: vitesse
-auj: aujourd'hui
-ar: apprendre
-ws: WhatsApp
+tcmd: ⌘
+tdel: ⌫
+topt: ⌥
+tenter: ↵
+tshift: ⇧
+techap: ⎋
+tctrl: ⌃
+ttab: ⇥
+tesp: ␣
+haut: ↑
+bas: ↓
+hautbas: ↕︎
+vide: ∅
+<-: ←
+?: ⸮
++-: ±
+=>: ⟹
+<=: ⟸
+<=>: ⟺
+"---": ―[]→
+"---<": ←[]―
+"---<>": ←[]→
+vs: ←[vs]→
+o-: ō
+u-: ū
+"o'": [ó, case]
+"O'": Ó
+"i'": í
+"c'": ć
+u': ú
+b': þ
+y': ý
+e-: ě
+E': É
+n': ń
+n-: ñ
+a': á
+ca: ça
+
+# math
+cg: ≡
+ccg: ≢
+x: ×
+NN: [ℕ, case]
+ZZ: [ℤ, case]
+DD: [𝔻, case]
+QQ: [ℚ, case]
+RR: [ℝ, case]
+CC: [ℂ, case]
+BB: [𝔹, case]
+"00": [𝟘, case]
+"11": [𝟙, case]
+bot: ⊥
+top: ⊤
+join: ⋈
+joindr: ⟖
+joinga: ⟕
+jointot: ⟗
+lfloor: ⌊
+rfloor: ⌋
+lceil: ⌈
+rceil: ⌉
+
+# anki
+ank: Anki
+(tp: "(titre et peintre)"
+vfv: "{{c1::v::v / f}}"
+vff: "{{c1::f::v / f}}"
+c&: "{{c1::"
+cé: "{{c2::"
+c": "{{c2::"
+(fa: "(français et anglais)"
+(af: "(anglais et français)"
+(fl: "(français et latin)"
+(l: "(latin)"
+fd: "(2)"
+fdf: "(3)"
+"'f": "(4)"
+gf: "(2 genres)"
+az: "::adj}}"
+us: "(US)"
+uk: "(UK)"
+"us:": "::US}}"
+"uk:": "::UK}}"
+"rac:": "::raccourci}}"
+"-)": |
+  -)
+
+  @
+
+  @
+
+  @
+
+  -
+"@&": |
+  -
+
+  @
+
+  -
+"@é": |
+  --
+
+  @
+
+  @
+
+  -
+'@"': |
+  ---
+
+  @
+
+  -
+"@r&": |
+  -r
+
+  @
+
+  -
+'@r"': |
+  ---r
+
+  @
+
+  -
+(pv: "(phrasal verb)"
+(iré: "(irrégulier)"
+uh: "({{c1::un::un / une}})"
+uuh: "({{c1::une::un / une}})"
+(u: "({{c1::un::un / une}})"
+(uu: "({{c1::une::un / une}})"
+(p: "(personnage)"
+(pa: "(personnage et acteur)"
+(aut: "(auteur)"
+"qq:": "::qui ?}}"
+
+# grec
+alpha: α
+beta: β
+gamma: [γ, case]
+Gamma: Γ
+delta: [δ, case]
+Delta: Δ
+epsilon: ε
+zeta: ζ
+eta: η
+theta: [θ, case]
+Theta: Θ
+iota: ι
+kappa: κ
+lambda: [λ, case]
+Lambda: Λ
+micro: μ
+mu: μ
+nu: ν
+ksi: [ξ, case]
+Ksi: Ξ
+pi: [π, case]
+Pi: Π
+rho: ρ
+sigma: [σ, case]
+Sigma: Σ
+tau: τ
+upsilon: υ
+phi: [ϕφ, case]
+Phi: Φ
+khi: χ
+psi: [ψ, case]
+Psi: Ψ
+omega: [ω, case]
+Omega: Ω
+
+# phonétique
+ùj: ʒ
+ùch: ʃ
+ùgn: ɲ
+ùng: ŋ
+ùr: ʁ
+ùa: ɑ
+ùè: ɛ
+ùo: ɔ
+ùe: ə
+ùan: ɑ̃
+ùon: ɔ̃
+ùin: ɛ̃
+ùun: œ̃
+ùth: ð
+"ù:": ː
+ùi: ɪ
+ùeu: ɜ
+ùA: ʌ
+ù': [ˈ, right]
+ù'': ˌ
+ùthh: θ
+ùou: ʊ
+ùeur: ɝ
+ùl: ɫ
+ùoh: ɒ
+ùu: ɥ
+
+# mails
+"@ho": quentinhauuy@hotmail.com
+"@g": quentinhauuy@gmail.com
+"@papa": michelhauuy@hotmail.com
+"@maman": monique.hauuy@gmail.com
+"@42": qhauuy@student.42mulhouse.fr
+
+# jours
 j&: lundi
 jé: mardi
 j": mercredi
@@ -46,36 +222,187 @@ j': jeudi
 j(: vendredi
 j§: samedi
 jè: dimanche
+
+# prompts
+tradsrt: |
+  Je vais te joindre un fichier ".srt".
+
+  Tu dois :
+  - Lire le fichier
+  - Traduire tous les dialogues du fichier en français
+
+  Conserve exactement la structure SRT : mêmes numéros, mêmes timecodes, mêmes blocs, même ordre, mêmes lignes vides.
+  Ne modifie pas les timecodes.
+  Ne supprime rien, n’ajoute rien, ne fusionne aucun bloc : tu changes uniquement le texte des sous-titres.
+  Garde la ponctuation et les marqueurs de sous-titrage quand ils existent (ex : [Music], (laughs), etc.) en les conservant tels quels ou en les traduisant seulement si c’est clairement naturel en français, sans casser le format.
+
+  Qualité de traduction :
+  - Français naturel, fluide, registre cohérent (tutoiement/vouvoiement, humour, niveau de langue)
+  - N’invente pas d’informations.
+  - Garde les noms propres tels quels (ex : “New York” reste “New York”).
+  - N’allonge pas inutilement : si tu peux faire aussi naturel en restant à peu près aussi court, fais-le, mais sans sacrifier le sens. (Si une réplique devient un peu longue, ce n’est pas grave.)
+
+  Sortie attendue :
+  - Crée un nouveau fichier SRT traduit, nommé comme l’original mais avec l’extension `.fr.srt` (ex : `episode01.en.srt` → `episode01.fr.srt`).
+  - Fournis-moi ce fichier en sortie (un fichier à télécharger), pas seulement le texte dans le chat.
+"r:": |
+  Je vais t’envoyer une recherche en français ou dans une langue étrangère.
+  Tu dois m’expliquer le plus précisément possible le ou les mots étrangers par rapport à ma langue maternelle (le français).
+  Plus précisément :
+
+  Dis moi si j'ai fait des fautes dans ma recherche.
+
+  Donne moi la prononciation du mot étranger dans une zone copiable en écriture API, entre barres obliques.
+  Si la recherche concerne l'anglais, utilise de préférence WordReference, sinon une autre source en la citant.
+  Une seule prononciation : /.../
+  Différence UK/US : /... (UK) / ... (US)/
+  Plusieurs prononciations : un seul bloc /p1 / p2/ (une seule paire de barres au début/fin)
+  Si c’est une autre langue : utilise une source fiable et cite-la.
+  Pas d’emoji dans la section prononciation.
+
+  Tu dois me donner la traduction et m’expliquer les nuances de façon précise.
+  Si la traduction marche bien dans les deux sens, pas besoin de beaucoup expliquer, donne moi juste quelques exemples. Sinon, donne-moi tous les sens possibles et explique-moi les différences par rapport au français. Essaie de me donner aussi la traduction inverse de ce que tu me donnes. Par exemple, si un mot peut se traduire par « a », « b » ou « c » selon le contexte, explique-moi les nuances, puis essaie de me donner les traductions principales de « a », « b », « c » dans l'autre sens pour que je me fasse la meilleure idée possible des nuances.
+
+  Hésite pas à me donner des conseils, relever les pièges, être pédagogique, et donner des exemples pertinents.
+
+  Ma recherche :
+  Langue étrangère : anglais
+  Recherche en français : <>
+  Recherche dans la langue étrangère : <>
+
+# vrac
+aub: au bureau
+bgt: The Big Bang Theory
+dia: dictionnaire
+car: caractère
+rac: raccourci
+cx: c'est
+ccx: c'était
+cv: cette
+pn: Python
+cpp: C++
+pls: plusieurs
+ram: rapidement
+pg: programme
+doc: document
+doct: documentation
+fom: forcément
+ex: exemple
+px: par exemple
+ds: dans
+mm: même
+av: avec
+JS: [JavaScript, case]
+TS: [TypeScript, case]
+qd: quand
+dv: devant
+pb: problème
+heum: heureusement
+ntm: notamment
+bc: beaucoup
+var: variable
+raym: rayonnement
+élom: électromagnétique
+th: théorème
+pd: pendant
+cta: contraire
+ctam: contrairement
+u: [un·e, left]
+cc: comme
+mtn: maintenant
+difm: différemment
+syy: synonyme
+sb: symbole
+sbq: symbolique
+sbqm: symboliquement
+qqc: quelque chose
+qqn: quelqu'un
+qesq: qu'est-ce qu
+msl: mails, slack
+tho: Thorgal
+rn: réaction
+alp: à la patinoire
+réa: réalise
+réat: réalisation
+ee: encore
+cp: compose
+vss: vitesse
+auj: aujourd'hui
+idf: identifi
+idft: identification
+pssr: processeur
+xp: expression
+exp: expérience
+tgtg: Too Good To Go
+ar: apprendre
+ars: apprentissage
+ws: WhatsApp
+lum: lumière
 qq: quelque
-alm: à la maison
-o-: ō
+poo: programmation orientée objet
+pnt: prononciation
+dd: disque dur
+uou: un ou une
+hdo: huile d'olive
+bdc: beurre de cacahuète
+ndc: noix de cajou
+pka: pKa
+be: Blue Exorcist
+sl: Stacklands
+alm: à
+kg: kilogramme
+qh: Quentin Hauuy
+tv: télévision
+tw: Twilight
+loa: locution latin
+"&ré": "1r@tonCodeur"
 dén: d'énergie
 én: énergie
 rs: résultat
+linux: Linux
+moc: mot-clé
+qqm: quelques minutes
+hg: https://github.com/raton-codeur/.git
+cqh: |
+  Cordialement,
+  Quentin Hauuy
 res: result
-ms: mosalingua
+pl: playlist
+fai: Fairy Tail
+ms: MosaLingua
 es: ensemble
 yt: YouTube
 roi: répertoire
+GOT: [Game of Thrones, case]
+dst: Don't Starve Together
 roic: répertoire courant
+tdl: to-do list
 tj: toujours
-cxc: c'était
+tt: trottinette
 fh: fichier
+éhm: échauffement
+jt: JT d'hier soir
 cm: comment
+ez: enzyme
 chg: change
 chgm: changement
 chgé: changé
-<->: ↔︎
 dirm: directement
-pq: pourquoi
+pq: [pourquoi, left]
+spq: spécifique
+spqm: spécifiquement
 apt: application
 mac: macOS
 ss: simple
 ssm: simplement
 simt: simulation
+tdr: table de rappel
+càs: cuillère à soupe
+càc: cuillère à café
+apm: apparemment
 ntt: notation
 sf: signifie
-sft: signification
+st: signification
 sét: sélection
 sél: sélectionne
 sélé: sélection
@@ -84,11 +411,17 @@ in: installe
 ié: installé
 rhh: recherche
 qu: question
+qum: questionnement
 ueu: utilisateur
 oeu: ordinateur
 nb: nombre
-dt: définition
+dt: [définition, left]
+prdt: production
 col: colonne
+rso: réseaux sociaux
+fla: flocons d'avoine
+grc: graines de chia
+cré: carottes râpées
 og: organise
 ogé: organisé
 ogt: organisation
@@ -97,20 +430,38 @@ on: ordonne
 oné: ordonné
 coo: coordonnée
 al: alors
+H: [hydrogène, case]
+C: [carbone, case]
 mf: modifie
 mft: modification
-vrm: vraiment
+osf: on s'en fout
+bbc: barbecue
+ldc: ligne de commande
+eft: en fait
 per: personnage
 ifq: informatique
-opc: openclassrooms
-myf: myfitnesspal
-";": ·
+exre: expression régulière
+opc: OpenClassrooms
+myf: MyFitnessPal
 fn: fonction
 fnn: fonctionne
+nn: autre nom
+blc: bats les couilles
 fnm: fonctionnement
+prb: probable
+prbé: probabilité
+prbm: probablement
+rdc: rentrer des cartes
+mdc: modifier des cartes
+mof: mots fléchés
+tr: traîne
+tré: traîné
 sys: système
-coè: complète
+bdd: base de données
+bdds: bases de données
 cop: complet
+copè: complète
+copm: complètement
 dsl: désolé
 sélt: sélection
 supp: supprime
@@ -122,32 +473,81 @@ bbt: bibliothèque
 dif: différent
 difc: différence
 ie: c'est-à-dire
-c&: "{{c1::"
-cé: "{{c2::"
-c": "{{c2::"
-(fa: (français et anglais)
-(af: (anglais et français)
+HP: [Harry Potter, case]
+hk: Hollow Knight
 tf: transforme
+tfé: transformé
+tft: transformation
+ref: référence
 an: anglais
 fr: français
 Fr: [France, case]
-tcmd: ⌘
-tdel: ⌫
-topt: ⌥
-tenter: ↵
-tshift: ⇧
-techap: ⎋
-tctrl: ⌃
-ttab: ⇥
+bs: Beat Saber
 cmd: commande
-haut: ↑
-bas: ↓
 dest: destination
 eo: "[et / ou]"
 pte: peut-être
+ptee: peut être
 psq: parce que
 tqt: t'inquiète
+mvm: mouvement
+math: mathématique
+mathm: mathématiquement
+pé: protéine
+idq: identique
+max: maximal
+min: minimal
+maxu: maximum
+minu: minimum
 vm: vraiment
+csq: conséquence
+ctt: constant
+cttm: constamment
+ll: au lit
+myc: McFly et Carlito
+adr: adresse
+para: paramètre
+sgl: signal
+sglm: signalement
+sy: système
+ce: cellule
+çè': "9740198656320"
+qç: Q9u7e4n0t1i9n8
+mè: manière
+db: database
+arg: argument
+stp: s'il te plaît
+svp: s'il vous plaît
+paa: patinage artistique
+std: standard
+tdt: traduction
+con: contact
+ft: facteur
+ip: implique
+ipt: implication
+ch: cherche
+ché: cherché
+rhhé: recherché
+cn: correspond
+cna: correspondance
+lg: longtemps
+dmg: dommage
+ser: sérieux
+serm: sérieusement
+pot: potentiel
+potm: potentiellement
+efm: effectivement
+env: environnement
+phq: physique
+phqm: physiquement
+né: nécessite
+néé: nécessité
+ess: essentiel
+essm: essentiellement
+cov: converti
+covt: conversion
+conv: conversation
+fç: façon
 esq:
   - est-ce que
   - left
@@ -158,3 +558,166 @@ te:
   - élément
   - left
 T: [température, case]
+abr: abréviation
+ré: réversible
+iré: irréversible
+ab: absent
+abc: absence
+abs: abscisse
+cb: combien
+dvp: développe
+dvpm: développement
+mn: multiplication
+ni: niveau
+élq: électrique
+élqm: électriquement
+éloq: électronique
+éloqm: électroniquement
+écé: électricité
+caré: caractérisé
+cq: caractéristique
+com: communique
+comt: communication
+tcomt: télécommunication
+spé: spécial
+spém: spécialement
+dp: dépend
+dpm: dépendamment
+diff: difficile
+llm: laver les mains
+diffm: difficilement
+aug: augmente
+augt: augmentation
+dim: diminue
+dimt: diminution
+apl: applique
+aplt: application
+énq: énergétique
+énqm: énergétiquement
+aé: acide aminé
+aés: acides aminés
+ppt: propriété
+prd: produit
+opé: opération
+até: activité
+vit: vitamine
+ctr: contrôle
+métq: métabolique
+égm: également
+ya: il y a
+ué: utilisé
+nv: nouveau
+nvl: nouvel
+nvlm: nouvellement
+pos: position
+posm: positionnement
+shh: schéma
+ph: pH
+acoa: acétyl-CoA
+bigo: Bigflo et Oli
+nbx: nombreux
+nbs: nombreuse
+gm: généralement
+rv: révision
+da: d'ailleurs
+ét: étymologie
+étm: étymologiquement
+fi: final
+fim: finalement
+tch: télécharge
+tchm: téléchargement
+'tch"': télécharger mp3
+"tch'": télécharger mp4
+ost: organisation
+ssi: si et seulement si
+ngt: navigation
+ngr: navigateur
+lr: longueur
+thiq: théorique
+thiqm: théoriquement
+ga: gauche
+dr: droit
+mc: Minecraft
+dirt: direction
+ppa: perperdiculaire
+ppl: parallèle
+crt: correction
+gp: groupe
+rég: régulier
+gts: Les Grosses Têtes
+évt: évolution
+str: structure
+stré: structuré
+strm: structurellement
+stm: strictement
+bsd: brosser les dents
+mdp: mot de passe
+vnu: valeurs nutritionnelles
+edt: emploi du temps
+log: logarithme
+méca: mécanique
+coef: coefficient
+or: orthographe
+voc: vocabulaire
+coon: conjugaison
+ass: assemble
+assr: assembleur
+vàv: vis-à-vis
+pdt: page de transfert
+my: mythologie
+myg: mythologie grecque
+myn: mythologie nordique
+déa: démarrage
+ap: après
+dap: d'après
+inf: inférieur
+sup: supérieur
+dpl: déplace
+dplm: déplacement
+lat: LaTeX
+sst: simplification
+qt: quantité
+qtt: quantification
+int: intérieur
+ext: extérieur
+intm: intérieurement
+extm: extérieurement
+dac: d'accord
+OS: [système d'exploitation, case]
+utt: utilisation
+maé: matériel
+ux: UNIX
+évm: évènement
+mé: mémoire
+lga: langage
+pss: processus
+idp: indépendant
+idpm: indépendamment
+rp: représente
+rpé: représenté
+rpt: représentation
+algo: algorithme
+algoq: algorithmique
+ep: entreprise
+pc: précis
+pcc: précision
+pcm: précisément
+pcd: précédent
+pgt: programmation
+popt: population
+co: connecte
+cox: connexion
+mat: matériau
+éval: évaluation
+sfm: suffisamment
+ang: anglicisme
+cdc: chaîne de caractères
+cdcs: chaînes de caractères
+fb: fabrique
+fbt: fabrication
+US: [États-Unis, case]
+UK: [Royaume-Uni, case]
+fam: facilement
+ém: écouter de la musique
+vaé: Valérian et Laureline
+dism: Disenchantment

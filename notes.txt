@@ -1,0 +1,4 @@
+
+revoir @: et tradsrt
+
+vérif les doublons via script
