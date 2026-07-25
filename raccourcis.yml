@@ -146,8 +146,8 @@ uuh: "({{c1::une::un / une}})"
 # grec
 alpha: α
 beta: β
-gamma: [γ, case]
-Gamma: Γ
+gamma: γ
+Gamma: [Γ, case]
 delta: [δ, case]
 Delta: Δ
 epsilon: ε
@@ -197,7 +197,7 @@ Omega: Ω
 "ù:": ː
 ùi: ɪ
 ùeu: ɜ
-ùA: ʌ
+ùA: [ʌ, case]
 ù': [ˈ, right]
 ù'': ˌ
 ùthh: θ
