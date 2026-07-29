@@ -4,6 +4,8 @@
 non-: ↛
 <->: ↔︎
 ): •
+(): ☐
+(x): ☑
 sp: ────────────────────────────
 tcmd: ⌘
 tdel: ⌫
@@ -43,6 +45,7 @@ n': ń
 n-: ñ
 a': á
 ca: ça
+nnn: "~"
 
 # math
 cg: ≡
@@ -75,7 +78,7 @@ vfv: "{{c1::v::v / f}}"
 vff: "{{c1::f::v / f}}"
 c&: "{{c1::"
 cé: "{{c2::"
-c": "{{c2::"
+c": "{{c3::"
 (fa: "(français et anglais)"
 (af: "(anglais et français)"
 (fl: "(français et latin)"
@@ -100,13 +103,13 @@ uk: "(UK)"
   @
 
   -
-"@&": |
+"-&": |
   -
 
   @
 
   -
-"@é": |
+"-é": |
   --
 
   @
@@ -114,19 +117,19 @@ uk: "(UK)"
   @
 
   -
-'@"': |
+'-"': |
   ---
 
   @
 
   -
-"@r&": |
+"-r": |
   -r
 
   @
 
   -
-'@r"': |
+'--r': |
   ---r
 
   @
@@ -134,8 +137,8 @@ uk: "(UK)"
   -
 (pv: "(phrasal verb)"
 (iré: "(irrégulier)"
-uh: "({{c1::un::un / une}})"
-uuh: "({{c1::une::un / une}})"
+uh: "{{c1::un::un / une}}"
+uuh: "{{c1::une::un / une}}"
 (u: "({{c1::un::un / une}})"
 (uu: "({{c1::une::un / une}})"
 (p: "(personnage)"
@@ -160,7 +163,6 @@ kappa: κ
 lambda: [λ, case]
 Lambda: Λ
 micro: μ
-mu: μ
 nu: ν
 ksi: [ξ, case]
 Ksi: Ξ
@@ -200,7 +202,7 @@ Omega: Ω
 ùA: [ʌ, case]
 ù': [ˈ, right]
 ù'': ˌ
-ùthh: θ
+# ùthh: θ → theta
 ùou: ʊ
 ùeur: ɝ
 ùl: ɫ
@@ -317,7 +319,6 @@ sbq: symbolique
 sbqm: symboliquement
 qqc: quelque chose
 qqn: quelqu'un
-qesq: qu'est-ce qu
 msl: mails, slack
 tho: Thorgal
 rn: réaction
@@ -388,10 +389,11 @@ chg: change
 chgm: changement
 chgé: changé
 dirm: directement
-pq: [pourquoi, left]
+pq: pourquoi
+ppq: parce que
+ppq': parce qu'
 spq: spécifique
 spqm: spécifiquement
-apt: application
 mac: macOS
 ss: simple
 ssm: simplement
@@ -403,9 +405,8 @@ apm: apparemment
 ntt: notation
 sf: signifie
 st: signification
-sét: sélection
-sél: sélectionne
-sélé: sélection
+sél: sélection
+sélé: sélectionné
 néa: nécessaire
 in: installe
 ié: installé
@@ -437,6 +438,10 @@ mft: modification
 osf: on s'en fout
 bbc: barbecue
 ldc: ligne de commande
+htt: http://
+htts : https://
+httw: http://www.
+httsw: https://www.
 eft: en fait
 per: personnage
 ifq: informatique
@@ -456,19 +461,19 @@ mdc: modifier des cartes
 mof: mots fléchés
 tr: traîne
 tré: traîné
-sys: système
 bdd: base de données
 bdds: bases de données
 cop: complet
 copè: complète
 copm: complètement
 dsl: désolé
-sélt: sélection
 supp: supprime
 suppt: suppression
 nom: normalement
 thi: théorie
+eq: est-ce que
 eq': est-ce qu'
+qeq: qu'est-ce qu
 bbt: bibliothèque
 dif: différent
 difc: différence
@@ -488,7 +493,6 @@ dest: destination
 eo: "[et / ou]"
 pte: peut-être
 ptee: peut être
-psq: parce que
 tqt: t'inquiète
 mvm: mouvement
 math: mathématique
@@ -548,9 +552,6 @@ cov: converti
 covt: conversion
 conv: conversation
 fç: façon
-esq:
-  - est-ce que
-  - left
 te:
   - temps
   - left
@@ -628,7 +629,6 @@ tch: télécharge
 tchm: téléchargement
 'tch"': télécharger mp3
 "tch'": télécharger mp4
-ost: organisation
 ssi: si et seulement si
 ngt: navigation
 ngr: navigateur
@@ -721,3 +721,7 @@ fam: facilement
 ém: écouter de la musique
 vaé: Valérian et Laureline
 dism: Disenchantment
+cd: condition
+at: avant
+q: que
+chat: ChatGPT

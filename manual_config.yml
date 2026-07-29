@@ -62,7 +62,7 @@ matches:
           - ∫
           - ∂
 
-  - triggers: ["emojiù"]
+  - triggers: ["eù"]
     replace: "{{output}}"
     vars:
     - name: output
@@ -81,9 +81,9 @@ matches:
             id: "😆"
           - label: "😅 gêné gêne gene"
             id: "😅"
-          - label: "🤣 mdrrr"
+          - label: "🤣 mdrrr hahaha rire"
             id: "🤣"
-          - label: "😂 mdr"
+          - label: "😂 mdr haha rire"
             id: "😂"
           - label: "🙂 :)"
             id: "🙂"
@@ -137,7 +137,7 @@ matches:
             id: "🫣"
           - label: "🤫 hush chut"
             id: "🤫"
-          - label: "🤔 pense réfléchi"
+          - label: "🤔 pense réfléchi hum"
             id: "🤔"
           - label: "🫡 yes oui sir chef"
             id: "🫡"
@@ -211,7 +211,7 @@ matches:
             id: "🤓"
           - label: "🧐 monocle"
             id: "🧐"
-          - label: "😕 :/"
+          - label: "😕 :/ hum bof"
             id: "😕"
           - label: "🫤 ://"
             id: "🫤"
@@ -311,8 +311,10 @@ matches:
             id: "👉"
           - label: "☝️ lève doigt"
             id: "☝️"
-          - label: "👍 pouce ok"
+          - label: "👍 pouce ok bien"
             id: "👍"
+          - label: "👌 rond ok dacc d'acc"
+            id: "👌"
           - label: "👎 pouce down"
             id: "👎"
           - label: "👊 bro"

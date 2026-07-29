@@ -11,8 +11,16 @@ def check_src(b):
 
             if current_trigger == previous_trigger:
                 raise ValueError(
-                    f"Collision : '{current_trigger}' est défini plusieurs fois :\n"
-                    f"'{current['replace']}' / '{previous['replace']}'"
+                    f"Collision : trigger défini plusieurs fois :\n"
+                    f"  • '{current_trigger}'→'{current['replace']}'\n"
+                    f"  • '{current_trigger}'→'{previous['replace']}'"
+                )
+
+            if current["replace"] == previous["replace"]:
+                raise ValueError(
+                    f"Collision : 2 triggers produisent le même texte :\n"
+                    f"  • '{previous_trigger}'→'{previous['replace']}'\n"
+                    f"  • '{current_trigger}'→'{current['replace']}'"
                 )
 
             if (
@@ -22,6 +30,6 @@ def check_src(b):
             ):
                 raise ValueError(
                     f"Collision entre "
-                    f"'{previous_trigger}'→'{previous['replace']}' et '{current_trigger}'→'{current['replace']}'\n"
-                    f"Au moins l'un des deux doit avoir l'option 'case'"
+                    f"'{previous_trigger}'→'{previous['replace']}' et '{current_trigger}'→'{current['replace']}' : "
+                    f"au moins l'un des deux doit avoir l'option 'case'"
                 )
